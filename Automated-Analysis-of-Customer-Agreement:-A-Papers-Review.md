@@ -30,8 +30,8 @@
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> |unnamed | SLA | creation/assessment | both | SLO-detector |  Sentences Classiﬁcation | Text classification | SVM|
-> |unnamed | SLA | creation/assessment | both |SLO-formula-detector |  Formulas Identiﬁcation  | Text classification | SVM|
+> |unnamed | SLA | creation/assessment | both | SLO-detector |  Sentences Classiﬁcation | Text classification | GATE, SVM|
+> |unnamed | SLA | creation/assessment | both |SLO-formula-detector |  Formulas Identiﬁcation  | Text classification | GATE, SVM|
 >
 > ### Approach
 > * Preprocessing the Agreement
