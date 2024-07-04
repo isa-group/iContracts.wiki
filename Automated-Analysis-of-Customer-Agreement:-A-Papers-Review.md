@@ -267,7 +267,7 @@ Abualhaija, and Lionel C Briand \
 > 
 > ### Code
 >
-> `Code Url`:  https://github.com/isa-group/iContracts\
+> `Code Url`:  https://github.com/isa-group/iContracts \
 > `Available`: Yes
 > 
 > ### Tools
