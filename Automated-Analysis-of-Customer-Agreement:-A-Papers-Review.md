@@ -1,55 +1,54 @@
 >### Contents
->  1. [Lippi et al. 2019 ICAIL](#claudette)
+>  1. [De Marco et al. 2016 CLOSER](#slo-extractor)
 >  2. [Harkous et al. 2018 USENIX](#polisis)
->  3. [Molino et al. 2024 ICSOC](#ican)
+>  3. [Lippi et al. 2019 ICAIL](#claudette)
 >  4. [Ganapathy et al. 2023 TSC](#rich_framework)
->  5. [De Marco et al. 2016 CLOSER](#slo-extractor)
+>  5. [Amaral et al. 2023 TSC](#gdpr)
+>  6. [Molino et al. 2024 ICSOC](#ican)
+
 <br>
 
->### General<a name="claudette"></a>
+>### General<a name="slo-extractor"></a>
 >
-> `Paper title`: CLAUDETTE: an automated detector of potentially unfair clauses in online terms of service \
-> `Authors`: Marco Lippi, Przemysław Pałka, Giuseppe Contissa, Francesca Lagioia, Hans-Wolfgang Micklitz, Giovanni Sartor & Paolo Torroni \
-> `Publication`: International Conference on Artificial
-Intelligence and Law \
-> `Year`: 2019 \
-> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-019-09243-2
+> `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
+> `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
+> `Publication`: International Conference on Cloud Computing and Services Science (CLOSER) \
+> `Year`: 2016 \
+> `DOI/URL`:  https://www.scitepress.org/Link.aspx?doi=10.5220/0005873100590066
 >
->### Summary
->
-> This study introduces CLAUDETTE, a machine learning-based tool designed to detect potentially unfair clauses in online Terms of Service (ToS). By employing a of 50 contracts with over 12,000 sentences, the study evaluates several machine learning approaches, including Support Vector Machines and deep learning architectures, to identify unfair terms. CLAUDETTE. This tool, accessible via a web server, offers significant improvements in monitoring and evaluating online contracts, providing valuable support for consumers and legal professionals.
+> ### Summary
+> 
+> 
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: Yes (references Polisis, a tool to automatically anylise privacy polices) \
-> `Analysis Type`: Static \
-> `Challenge`: (2) Ensuring Compliance of the CA with Regulations
+> `Mentions Automated Analysis`:   \
+> `Analysis Type`:  Static\
+> `Challenge`: (1) In-depth Analysis of CA
 >
->| Tool      | Artifact | Operation              | Atl. name                          | Task type           | Approach |
->|-----------|----------|------------------------|------------------------------------|---------------------|----------|
->| CLAUDETTE | ToS      | unfair-terms-detection | Potentially Unfair Terms Detection | Text classification | SVM      |
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | | | |   | |     |  | |
 >
->### Approach
+> ### Approach
+> *
+> 
+> ### Code
 >
-> * 
+> `Code Url`: 
+> `Available`: 
+> 
+> ### Tools
+> 
+> `Name`:  \
+> `Url`:  \
+> `Available`: 
 >
->### Code
->
-> `Code Url`: n/a \
-> `Available`: No
->
->### Tools
->
-> `Name`: CLAUDETTE \
-> `Url`: http://claudette.eui.eu/demo/ \
-> `Available`: Yes
->
->### Datasets
->
-> `Name`:      50 Terms of Service in English \
-> `Url`:       http://claudette.eui.eu/corpora/index.html \
-> `Size`:      2.2 Mb \
-> `Available`: Yes
+> ### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
 
 <br>
 
@@ -105,47 +104,49 @@ Intelligence and Law \
 
 <br>
 
->### General<a name="ican"></a>
+>### General<a name="claudette"></a>
 >
-> `Paper title`:  Towards a Systematic Comparison Framework for Cloud Services Customer Agreements \
-> `Authors`: Elena Molino-Peña and José María García  \
-> `Publication`: Service-Oriented Computing – ICSOC 2023 Workshops \
-> `Year`: 2024 \
-> `DOI/URL`: https://doi.org/10.1007/978-981-97-0989-2_19
+> `Paper title`: CLAUDETTE: an automated detector of potentially unfair clauses in online terms of service \
+> `Authors`: Marco Lippi, Przemysław Pałka, Giuseppe Contissa, Francesca Lagioia, Hans-Wolfgang Micklitz, Giovanni Sartor & Paolo Torroni \
+> `Publication`: International Conference on Artificial
+Intelligence and Law \
+> `Year`: 2019 \
+> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-019-09243-2
 >
-> ### Summary
->This paper introduces an automated system for analysing and comparing contracts, consisting of an information extractor and an analysis engine. A prototype was developed that uses LLMs to automatically identify obligations, rights and actors involved in contracts. This prototype also runs a preliminary analysis to assess how a contract benefits the customer versus the supplier. To validate the system, two objectives were set: first, to evaluate the performance of the system in a real scenario by analysing the SLA of different cloud service providers; second, to compare the results of the prototype with other methods, including the Chat GPT model and a framework developed by Natalona et al. using manual analysis as a reference.
+>### Summary
+>
+> This study introduces CLAUDETTE, a machine learning-based tool designed to detect potentially unfair clauses in online Terms of Service (ToS). By employing a of 50 contracts with over 12,000 sentences, the study evaluates several machine learning approaches, including Support Vector Machines and deep learning architectures, to identify unfair terms. CLAUDETTE. This tool, accessible via a web server, offers significant improvements in monitoring and evaluating online contracts, providing valuable support for consumers and legal professionals.
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`:  Yes\
-> `Analysis Type`:  Static\
-> `Challenge`: (1) In-depth Analysis of CA
+> `Mentions Automated Analysis`: Yes (references Polisis, a tool to automatically anylise privacy polices) \
+> `Analysis Type`: Static \
+> `Challenge`: (2) Ensuring Compliance of the CA with Regulations
 >
-> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
-> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | iCan | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | Sentence Embedding, LLM |
-> | iCan | SLA |Assessment |  Customer    | actor-identification  | -      |   | LLM |
+>| Tool      | Artifact | Operation              | Atl. name                          | Task type           | Approach |
+>|-----------|----------|------------------------|------------------------------------|---------------------|----------|
+>| CLAUDETTE | ToS      | unfair-terms-detection | Potentially Unfair Terms Detection | Text classification | SVM      |
 >
-> ### Approach
+>### Approach
 >
-> ![system workflow](./system_workflow.png)
-> 
-> ### Code
+> * 
 >
-> `Code Url`:  https://github.com/isa-group/iContracts\
-> `Available`: Yes
-> 
-> ### Tools
-> 
-> `Name`: iCan \
-> `Url`: n/a \
+>### Code
+>
+> `Code Url`: n/a \
 > `Available`: No
 >
-> ### Datasets
-> 
-> `Name`: slas-obligations-rights-sentences \
-> `Url`: https://huggingface.co/datasets/marmolpen3/slas-obligations-rights-sentences \
+>### Tools
+>
+> `Name`: CLAUDETTE \
+> `Url`: http://claudette.eui.eu/demo/ \
+> `Available`: Yes
+>
+>### Datasets
+>
+> `Name`:      50 Terms of Service in English \
+> `Url`:       http://claudette.eui.eu/corpora/index.html \
+> `Size`:      2.2 Mb \
 > `Available`: Yes
 
 <br>
@@ -194,44 +195,93 @@ Intelligence and Law \
 
 <br>
 
->### General<a name="slo-extractor"></a>
+>### General<a name="gdpr"></a>
 >
-> `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
-> `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
-> `Publication`: International Conference on Cloud Computing and Services Science (CLOSER) \
-> `Year`: 2016 \
-> `DOI/URL`:  https://www.scitepress.org/Link.aspx?doi=10.5220/0005873100590066
+> `Paper title`: NLP-based Automated Compliance Checking of
+Data Processing Agreements against GDPR \
+> `Authors`:  Orlando Amaral, Muhammad Ilyas Azeem, Sallam
+Abualhaija, and Lionel C Briand \
+> `Publication`: IEEE Transactions on Software Engineering (TSC) \
+> `Year`: 2023 \
+> `DOI/URL`: https://doi.org/10.1109/TSE.2023.3288901
 >
 > ### Summary
-> 
-> 
+>
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`:   \
+> `Mentions Automated Analysis`: \
+> `Analysis Type`: \
+> `Challenge`: 
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+>
+> ### Approach
+>
+> 
+> ### Code
+>
+> `Code Url`:  
+> `Available`:
+> 
+> ### Tools
+> 
+> `Name`: \
+> `Url`: \
+> `Available`:
+>
+> ### Datasets
+> 
+> `Name`:  \
+> `Url`:  \
+> `Available`:
+
+<br>
+
+>### General<a name="ican"></a>
+>
+> `Paper title`:  Towards a Systematic Comparison Framework for Cloud Services Customer Agreements \
+> `Authors`: Elena Molino-Peña and José María García  \
+> `Publication`: Service-Oriented Computing – ICSOC 2023 Workshops \
+> `Year`: 2024 \
+> `DOI/URL`: https://doi.org/10.1007/978-981-97-0989-2_19
+>
+> ### Summary
+>This paper introduces an automated system for analysing and comparing contracts, consisting of an information extractor and an analysis engine. A prototype was developed that uses LLMs to automatically identify obligations, rights and actors involved in contracts. This prototype also runs a preliminary analysis to assess how a contract benefits the customer versus the supplier. To validate the system, two objectives were set: first, to evaluate the performance of the system in a real scenario by analysing the SLA of different cloud service providers; second, to compare the results of the prototype with other methods, including the Chat GPT model and a framework developed by Natalona et al. using manual analysis as a reference.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`:  Yes\
 > `Analysis Type`:  Static\
 > `Challenge`: (1) In-depth Analysis of CA
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | | | |   | |     |  | |
+> | iCan | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | Sentence Embedding, LLM |
+> | iCan | SLA |Assessment |  Customer    | actor-identification  | -      |   | LLM |
 >
 > ### Approach
-> *
+>
+> ![system workflow](./system_workflow.png)
 > 
 > ### Code
 >
-> `Code Url`: 
-> `Available`: 
+> `Code Url`:  https://github.com/isa-group/iContracts\
+> `Available`: Yes
 > 
 > ### Tools
 > 
-> `Name`:  \
-> `Url`:  \
-> `Available`: 
+> `Name`: iCan \
+> `Url`: n/a \
+> `Available`: No
 >
 > ### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: slas-obligations-rights-sentences \
+> `Url`: https://huggingface.co/datasets/marmolpen3/slas-obligations-rights-sentences \
+> `Available`: Yes
+
+<br>
+
+
