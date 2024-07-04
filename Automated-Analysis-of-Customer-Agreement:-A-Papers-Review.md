@@ -263,7 +263,7 @@ Abualhaija, and Lionel C Briand \
 >
 > ### Approach
 >
-> ![system workflow](./system_workflow.png)
+> ![system_workflow](https://github.com/isa-group/iContracts/assets/44238816/eba02a66-1a40-49ce-b863-50782b6d8562)
 > 
 > ### Code
 >
