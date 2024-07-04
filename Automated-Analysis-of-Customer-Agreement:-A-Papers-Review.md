@@ -1,0 +1,237 @@
+>### Contents
+>  1. [Lippi et al. 2019 ICAIL](#claudette)
+>  2. [Harkous et al. 2018 USENIX](#polisis)
+>  3. [Molino et al. 2024 ICSOC](#ican)
+>  4. [Ganapathy et al. 2023 TSC](#rich_framework)
+>  5. [De Marco et al. 2016 CLOSER](#slo-extractor)
+<br>
+
+>### General<a name="claudette"></a>
+>
+> `Paper title`: CLAUDETTE: an automated detector of potentially unfair clauses in online terms of service \
+> `Authors`: Marco Lippi, Przemysław Pałka, Giuseppe Contissa, Francesca Lagioia, Hans-Wolfgang Micklitz, Giovanni Sartor & Paolo Torroni \
+> `Publication`: International Conference on Artificial
+Intelligence and Law \
+> `Year`: 2019 \
+> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-019-09243-2
+>
+>### Summary
+>
+> This study introduces CLAUDETTE, a machine learning-based tool designed to detect potentially unfair clauses in online Terms of Service (ToS). By employing a of 50 contracts with over 12,000 sentences, the study evaluates several machine learning approaches, including Support Vector Machines and deep learning architectures, to identify unfair terms. CLAUDETTE. This tool, accessible via a web server, offers significant improvements in monitoring and evaluating online contracts, providing valuable support for consumers and legal professionals.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: Yes (references Polisis, a tool to automatically anylise privacy polices) \
+> `Analysis Type`: Static \
+> `Challenge`: (2) Ensuring Compliance of the CA with Regulations
+>
+>| Tool      | Artifact | Operation              | Atl. name                          | Task type           | Approach |
+>|-----------|----------|------------------------|------------------------------------|---------------------|----------|
+>| CLAUDETTE | ToS      | unfair-terms-detection | Potentially Unfair Terms Detection | Text classification | SVM      |
+>
+>### Approach
+>
+> * 
+>
+>### Code
+>
+> `Code Url`: n/a \
+> `Available`: No
+>
+>### Tools
+>
+> `Name`: CLAUDETTE \
+> `Url`: http://claudette.eui.eu/demo/ \
+> `Available`: Yes
+>
+>### Datasets
+>
+> `Name`:      50 Terms of Service in English \
+> `Url`:       http://claudette.eui.eu/corpora/index.html \
+> `Size`:      2.2 Mb \
+> `Available`: Yes
+
+<br>
+
+>### General<a name="polisis"></a>
+>
+> `Paper title`: Polisis: Automated Analysis and Presentation of Privacy Policies Using Deep Learning \
+> `Authors`: Hamza Harkous, Kassem Fawaz, Remi Lebret, Florian Schaub, Kang G. Shin, and Karl Aberer \
+> `Publication`: USENIX \
+> `Year`: 2018 \
+> `DOI/URL`: https://arxiv.org/abs/1802.02561
+>
+> ### Summary
+>
+> This work introduces Polisis, a novel automated framework for the comprehensive analysis of privacy policies, enhancing both user comprehension and regulatory oversight. Leveraging a privacy-centric language model trained on 130,000 policies and a sophisticated hierarchy of neural network classifiers, Polisis annotates policy segments with high-level and fine-grained labels. This enables dynamic, multi-dimensional queries, surpassing the capabilities of prior methods. Demonstrated through two applications: (1) automated privacy icon assignment with 88.4% accuracy and  (2) PriBot, a question-answering system that provides correct answers in its top three results 82% of the time.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: Yes (used in the titles) \
+> `Analysis Type`: Static \
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Tool    | Artifact | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | Polisis | ToS      | privacy-policy-analysis  | Privacy Icon Prediction      | Text classification   | Sentence Embedding, MLP |
+> | PriBot  | ToS      | question-anwsering       | Free-form Question-Answering | Information Retrieval | Sentence Embedding      |
+>
+> ### Approach
+>
+> * Custom language model trained with 130K privacy policy documents to produce high quality text embeddings.
+> * MLP trained to predict Privacy Icons given the text segment embedding.
+> * Document segments ranking algorithm, using embeddings, used to retrieve relevant information for QA (PriBot)
+> 
+> ### Code
+>
+> `Code Url`: n/a \
+> `Available`: No
+> 
+> ### Tools
+> 
+> `Name`: Polisis \
+> `Url`: n/a \
+> `Available`: No (was available in the past)
+>
+> `Name`: PriBot \
+> `Url`: n/a \
+> `Available`: No (was available in the past)
+> 
+> ### Datasets
+> 
+> `Name`: OPP-115 \
+> `Url`: https://www.usableprivacy.org/data \
+> `Available`: Yes
+
+<br>
+
+>### General<a name="ican"></a>
+>
+> `Paper title`:  Towards a Systematic Comparison Framework for Cloud Services Customer Agreements \
+> `Authors`: Elena Molino-Peña and José María García  \
+> `Publication`: Service-Oriented Computing – ICSOC 2023 Workshops \
+> `Year`: 2024 \
+> `DOI/URL`: https://doi.org/10.1007/978-981-97-0989-2_19
+>
+> ### Summary
+>This paper introduces an automated system for analysing and comparing contracts, consisting of an information extractor and an analysis engine. A prototype was developed that uses LLMs to automatically identify obligations, rights and actors involved in contracts. This prototype also runs a preliminary analysis to assess how a contract benefits the customer versus the supplier. To validate the system, two objectives were set: first, to evaluate the performance of the system in a real scenario by analysing the SLA of different cloud service providers; second, to compare the results of the prototype with other methods, including the Chat GPT model and a framework developed by Natalona et al. using manual analysis as a reference.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`:  Yes\
+> `Analysis Type`:  Static\
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | iCan | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | Sentence Embedding, LLM |
+> | iCan | SLA |Assessment |  Customer    | actor-identification  | -      |   | LLM |
+>
+> ### Approach
+>
+> ![system workflow](./system_workflow.png)
+> 
+> ### Code
+>
+> `Code Url`:  https://github.com/isa-group/iContracts\
+> `Available`: Yes
+> 
+> ### Tools
+> 
+> `Name`: iCan \
+> `Url`: n/a \
+> `Available`: No
+>
+> ### Datasets
+> 
+> `Name`: slas-obligations-rights-sentences \
+> `Url`: https://huggingface.co/datasets/marmolpen3/slas-obligations-rights-sentences \
+> `Available`: Yes
+
+<br>
+
+>### General<a name="rich_framework"></a>
+>
+> `Paper title`:  A Semantically Rich Framework to Automate Cloud Service Level Agreements \
+> `Authors`: Ganapathy, Divya Natolana and Joshi, Karuna Pande \
+> `Publication`: IEEE Transactions on Services Computing \
+> `Year`: 2023 \
+> `DOI/URL`:  https://doi.org/10.1109/TSC.2022.3140585
+>
+> ### Summary
+> 
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: Talk about automated extraction  \
+> `Analysis Type`:  Static\
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | Framework | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | pattern-based |
+>
+> ### Approach
+> *
+> 
+> ### Code
+>
+> `Code Url`: n/a
+> `Available`: No
+> 
+> ### Tools
+> 
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
+>
+> ### Datasets
+> 
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
+
+<br>
+
+>### General<a name="slo-extractor"></a>
+>
+> `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
+> `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
+> `Publication`: International Conference on Cloud Computing and Services Science (CLOSER) \
+> `Year`: 2016 \
+> `DOI/URL`:  https://www.scitepress.org/Link.aspx?doi=10.5220/0005873100590066
+>
+> ### Summary
+> 
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`:   \
+> `Analysis Type`:  Static\
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | | | |   | |     |  | |
+>
+> ### Approach
+> *
+> 
+> ### Code
+>
+> `Code Url`: 
+> `Available`: 
+> 
+> ### Tools
+> 
+> `Name`:  \
+> `Url`:  \
+> `Available`: 
+>
+> ### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
