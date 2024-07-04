@@ -1,14 +1,16 @@
 >### Contents
->  1. [De Marco et al. 2016 CLOSER](#slo-extractor)
->  2. [Harkous et al. 2018 USENIX](#polisis)
->  3. [Lippi et al. 2019 ICAIL](#claudette)
->  4. [Ganapathy et al. 2023 TSC](#rich_framework)
->  5. [Amaral et al. 2023 TSC](#gdpr)
->  6. [Molino et al. 2024 ICSOC](#ican)
+>  1. [Muller et al. 2014 TSC](#salmonada)
+>  2. [De Marco et al. 2016 CLOSER](#slo-extractor)
+>  3. [Harkous et al. 2018 USENIX](#polisis)
+>  4. [Lippi et al. 2019 ICAIL](#claudette)
+>  5. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
+>  6. [Ganapathy et al. 2023 TSC](#rich_framework)
+>  7. [Amaral et al. 2023 TSC](#gdpr)
+>  8. [Molino et al. 2024 ICSOC](#ican)
 
 <br>
 
->### General<a name="slo-extractor"></a>
+> ### General<a name="slo-extractor"></a>
 >
 > `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
 > `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
@@ -18,37 +20,40 @@
 >
 > ### Summary
 > 
-> 
+> The paper investigates automating the extraction of information from Service Level Agreements (SLAs), vital for quality service management in cloud computing. Given the complexity and legal jargon in SLAs, the paper introduces a method using natural language processing and machine learning to parse and identify essential elements like service definitions, metrics, and penalties. The effectiveness of this method was tested on 36 SLA documents from companies such as Amazon and Microsoft, using five different classification algorithms. The research also delves into the lifecycle of an SLA, including its negotiation, co-signing, and execution phases, and examines the structure and content of these agreements. **Highlighting the potential of this technology -extraction of crucial information- to enhance automatic monitoring and management of cloud services**, the study suggests it could also assist in legal and forensic analyses. Initial findings show promise in accurately extracting vital information, with recommendations for future improvements to increase the method's robustness and accuracy.
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`:   \
-> `Analysis Type`:  Static\
+> `Mentions Automated Analysis`: Talk about automated extraction of information  \
+> `Analysis Type`:  Static \
 > `Challenge`: (1) In-depth Analysis of CA
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | | | |   | |     |  | |
+> |unnamed | SLA | creation/assessment | both | SLO-detector |  Sentences Classiﬁcation | Text classification | SVM|
+> |unnamed | SLA | creation/assessment | both |SLO-formula-detector |  Formulas Identiﬁcation  | Text classification | SVM|
 >
 > ### Approach
-> *
-> 
+> * Preprocessing the Agreement
+> * Sentences Classiﬁcation. Taxonomy of SLOs: 1. Deﬁnition, 2. Value and 3. Not deﬁnition
+> * Formulas Identiﬁcation. If Definition: Mathematical formula and Textual formula
+>
 > ### Code
 >
-> `Code Url`: 
-> `Available`: 
+> `Code Url`: n/a \
+> `Available`: No
 > 
 > ### Tools
 > 
-> `Name`:  \
-> `Url`:  \
-> `Available`: 
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
 >
 > ### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
 
 <br>
 
