@@ -161,25 +161,33 @@ Intelligence and Law \
 >
 > ### Summary
 > 
-> 
+> The article introduces a semantic framework to automate the management of SLAs in cloud services, using NLP and semantic web to extract key terms and metrics from SLAs. The goal is to facilitate the comparison and evaluation of SLAs across different providers, addressing the issue of lack of standardization and the labor-intensive nature of manual analysis. However, the techniques employed are limited as they are primarily based on linguistic patterns, which may not capture all nuances of legal language in SLAs. Additionally, the effectiveness of their approach depends heavily on the structure of the agreements, which can vary significantly. The framework allows for the extracted information to be represented in a knowledge graph, enhancing users' ability to make informed decisions.
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: Talk about automated extraction  \
-> `Analysis Type`:  Static\
+> `Mentions Automated Analysis`: Talk about automated extraction of information \
+> `Analysis Type`:  Static \
 > `Challenge`: (1) In-depth Analysis of CA
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | Framework | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | pattern-based |
+> | Framework | SLA | Assessment |  Customer  | -  | *Key term extraction* | compare with standards | not explained |
+> | Framework | SLA | Assessment |  Customer  | compensations-detector  | table extraction    | Information extraction | web-scrapping, pattern-based |
+> | Framework | SLA | Assessment |  Customer  | definition-detector  | definition extraction    | Information extraction  | pattern-based |
+> | Framework | SLA | Assessment |  Customer  | *similar-terms-detector* | *skip-gram deep network model* | Text classification | Word2vec, skip-gram model |
+> | Framework | SLA | Assessment |  Customer  | obligations-rights-actor-detector  | deontic logic extractor     | Information extraction, Text classification  | pattern-based, nlp (POS tagging) |
 >
 > ### Approach
-> *
+> * Text preprocesing - web scrapping or pdf reader 
+> * Information extractor - based-pattern and some NLP
+> * Ontology model (graph with the extracted information) 
+> * Sparql queries
+><img width="940" alt="framework_natolana" src="https://github.com/isa-group/iContracts/assets/44238816/faf00973-5834-47ac-bcfa-bf257e6b8e78">
 > 
 > ### Code
 >
-> `Code Url`: n/a
-> `Available`: No
+> `Code Url`: https://www.proquest.com/openview/b8367eaa55597c7c14cff0f2e237a54e/1.pdf?pq-origsite=gscholar&cbl=18750&diss=y \
+> `Available`: Partial
 > 
 > ### Tools
 > 
