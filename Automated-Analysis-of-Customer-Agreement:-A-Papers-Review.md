@@ -4,6 +4,7 @@
 >  3. [Harkous et al. 2018 USENIX](#polisis)
 >  4. [Lippi et al. 2019 ICAIL](#claudette)
 >  5. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
+>  6. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
 >  6. [Ganapathy et al. 2023 TSC](#rich_framework)
 >  7. [Amaral et al. 2023 TSC](#gdpr)
 >  8. [Molino et al. 2024 ICSOC](#ican)
@@ -153,6 +154,57 @@ Intelligence and Law \
 > `Url`:       http://claudette.eui.eu/corpora/index.html \
 > `Size`:      2.2 Mb \
 > `Available`: Yes
+
+<br>
+
+>### General<a name="gdpr-privacy"></a>
+>
+> `Paper title`: AI-enabled Automation for Completeness
+Checking of Privacy Policies \
+> `Authors`: Orlando Amaral, Sallam Abualhaija, Damiano Torre,
+Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
+> `Publication`:  TSE \
+> `Year`: 2021 \
+> `DOI/URL`: 10.1109/TSE.2021.3124332
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: they talk about automated solution, and also, privacy policy analysis  \
+> `Analysis Type`: Static \
+> `Challenge`: (2) Ensuring Compliance of the CA with Regulations
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * Phase A: Metadata Identification. Takes as an input a privacy
+policy, and returns the metadata types that are present
+in this policy as an intermediary output. More precisely,
+Phase A results in a binary decision for each metadata
+type regarding whether or not it is present in the input
+privacy policy.
+> * Phase B: Completeness Checking. Takes as an input the identified metadata types from Phase A and the user input based on the questionnaire. Then returns a detailed report about whether the input privacy policy is complete according to GDPR.
+> 
+> ### Code
+>
+> `Code Url`: https://figshare.com/articles/online_resource/CompAI/23676069?file=41711001 \
+> `Available`: Yes
+> 
+> ### Tools
+> 
+> `Name`: CompAI \
+> `Url`: https://compai.uni.lu \
+> `Available`: Partially (controlled access)
+>
+> ### Datasets
+> 
+> `Name`: EvaluationSet \
+> `Url`: https://figshare.com/articles/online_resource/CompAI/23676069?file=41684754 \
+> `Available`: Partially
 
 <br>
 
