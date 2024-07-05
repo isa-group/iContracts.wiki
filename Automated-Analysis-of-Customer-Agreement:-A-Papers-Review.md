@@ -10,6 +10,59 @@
 
 <br>
 
+>### General<a name="salmonada"></a>
+>
+> `Paper title`: Comprehensive Explanation of
+SLA Violations at Runtime  \
+> `Authors`: Carlos Müller, Marc Oriol, Xavier Franch, Jordi Marco, Manuel Resinas, Antonio Ruiz-Cortés and Marc Rodríguez \
+> `Publication`: IEEE TSC \
+> `Year`: 2014 \
+> `DOI/URL`: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6606792
+>
+> ### Summary
+> This paper introduces SALMonADA, a platform that aims to improve upon existing approaches (SALMon and ADA) by offering a more expressive SLA framework, automated monitoring configuration, and accurate explanations for SLA violations. The platform uses a constraint satisfaction problem technique to detect violations of SLA and provide explanations, ensuring timely and comprehensive reports. Evaluations demonstrate SALMonADA's low intrusiveness and its effectiveness in maintaining QoS, making it a practical tool for real-world SLA supervision.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: No \
+> `Analysis Type`: Dynamic \
+> `Challenge`: (3) Monitoring and Enforcement of CA
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | SALMonADA | SLA | Execution | Consumer | sla-compliance | SLA Violation, violation detection, detection and explanation of violations | CSP | CSP based techniques|
+>
+> ### Approach
+>
+> * Leverages SALMon and ADA (to previously developed tools) to create a robust, flexible platform for SLA supervision.
+> * Utilizes the WS-Agreement structure to represent the SLA.
+> * Employs a constraint satisfaction problem (CSP)-based technique to find SLA violations and provide explanations.
+> * Automates the monitoring configuration by extracting necessary information from SLAs.
+> * Uses Monitoring Management Document (MMD) to centralize monitoring-related information without coupling to a specific API or query language.
+> * Introduces the Service Level Fulfillment (SLF) document to explain violations accurately by identifying violated terms and corresponding monitored results.
+> * Supports both push and pull strategies for timely and comprehensive violation notifications.
+> * Adopts a service-oriented architecture to maintain low coupling and high cohesion, allowing independent evolution and substitution of core components.
+> * Evaluates the platform's performance over real services, ensuring low intrusiveness and demonstrating its practical benefits in QoS monitoring and SLA supervision.
+>
+> #### Code
+>
+> `Code Url`: n/a \
+> `Available`: No
+>
+> #### Tools
+>
+> `Name`: SALMonADA \
+> `Url`: n/a \
+> `Available`: No
+>
+> #### Datasets
+>
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
+
+<br>
+
 > ## Summary of papers analysed
 > ### General <a name="slo-extractor"></a>
 >
