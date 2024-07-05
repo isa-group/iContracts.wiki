@@ -179,7 +179,7 @@ Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | CompAI | ToS |  |  | gdpr-compliance | |  | NLP, ML,  |
+> | CompAI | ToS | creation/assessment | provider/customer | gdpr-compliance | completeness against GDPR | Text classification | classical NLP preprocessing, word embedding (GloVe),  ML (SVM)|
 >
 > ### Approach
 > * Phase A: Metadata Identification. Takes as an input a privacy
