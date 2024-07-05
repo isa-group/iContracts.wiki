@@ -157,6 +157,54 @@ Intelligence and Law \
 
 <br>
 
+>### General<a name="billing_life_cycle"></a>
+>
+> `Paper title`: A Flexible Billing Life Cycle for Cloud Services
+Using Augmented Customer Agreements  \
+> `Authors`: José María García, Octavio Martín-Díaz, Pablo Fernandez, Carlos Müller, and Antonio Ruiz-Cortés \
+> `Publication`: IEEE Access \
+> `Year`: 2021 \
+> `DOI/URL`: 10.1109/ACCESS.2021.3066443
+>
+> ### Summary
+> The paper outlines a new approach to billing in cloud computing, enhancing current methods by integrating customizable pricing and billing terms into Customer Agreements (CAs). These terms include potential discounts or overcharges based on specific service conditions. An automated monitoring tool is developed to dynamically adjust billing according to real-time service usage, effectively linking service performance with billing adjustments. This rule-based system is evaluated in a real-world scenario, demonstrating its ability to provide dynamic and flexible billing solutions. The advantages of this approach are highlighted through a comparative analysis of over 50 existing tools, underscoring the benefits of a rule-based system in offering more adaptable and responsive billing practices in cloud services.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`: Dynamic \
+> `Challenge`: (3) Monitoring and enforcement of CA. 
+In particular, they use the metrics and SLO definitions of the SLA and monitor whether the provider breaches the SLA, applying compensation or discounts during the billing process.
+>
+> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
+> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
+> | Governify - poetisa | pricing | execution | provider/consumer | sla-compliance |  | logical operators |  |
+> | Governify - poetisa | pricing | execution | provider/consumer | sla-driven-billing |  | rules-based | |
+>
+> ### Approach
+> * Evaluate compliance with SLA indicators
+> * Automatically update billing if necessary 
+><img width="929" alt="Screenshot 2024-07-05 at 20 04 02" src="https://github.com/isa-group/iContracts/assets/44238816/45a7b05c-d629-4e3c-bc02-8913bfd06911">
+> 
+> ### Code
+>
+> `Code Url`: https://github.com/isa-group/billing-performance \
+> `Available`: Yes
+> 
+> ### Tools
+> 
+> `Name`: Governify - poetisa \
+> `Url`: https://github.com/isa-group/governify-project-poetisa-render/tree/master \
+> `Available`: Yes
+>
+> ### Datasets
+> 
+> `Name`:  \
+> `Url`: https://github.com/isa-group/billing-performance/tree/master/exp5_2020-2-19/Datasets \
+> `Available`: Yes
+
+<br>
+
 >### General<a name="gdpr-privacy"></a>
 >
 > `Paper title`: AI-enabled Automation for Completeness
