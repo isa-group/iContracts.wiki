@@ -188,7 +188,9 @@ Phase A results in a binary decision for each metadata
 type regarding whether or not it is present in the input
 privacy policy.
 > * Phase B: Completeness Checking. Takes as an input the identified metadata types from Phase A and the user input based on the questionnaire. Then returns a detailed report about whether the input privacy policy is complete according to GDPR.
-> 
+>
+> <img width="1195" alt="CompAI" src="https://github.com/isa-group/iContracts/assets/44238816/f011dd0c-c85e-49ae-9017-721f42b430f2">
+>
 > ### Code
 >
 > `Code Url`: https://figshare.com/articles/online_resource/CompAI/23676069?file=41711001 \
