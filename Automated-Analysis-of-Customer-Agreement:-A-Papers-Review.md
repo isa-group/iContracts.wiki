@@ -1,4 +1,4 @@
->### Contents
+>## Contents
 >  1. [Muller et al. 2014 TSC](#salmonada)
 >  2. [De Marco et al. 2016 CLOSER](#slo-extractor)
 >  3. [Harkous et al. 2018 USENIX](#polisis)
@@ -11,6 +11,7 @@
 
 <br>
 
+> ## Summary of papers analysed
 > ### General<a name="slo-extractor"></a>
 >
 > `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
