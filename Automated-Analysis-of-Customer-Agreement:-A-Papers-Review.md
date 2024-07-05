@@ -10,7 +10,8 @@
 
 <br>
 
-> ## Towards Automatic Service Level Agreements Information Extraction <a name="slo-extractor"></a>
+> ## Summary of papers analysed
+> ### General <a name="slo-extractor"></a>
 >
 > `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
 > `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
