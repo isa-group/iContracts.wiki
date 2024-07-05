@@ -6,7 +6,6 @@
 >  5. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
 >  6. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
 >  6. [Ganapathy et al. 2023 TSC](#rich_framework)
->  7. [Amaral et al. 2023 TSC](#gdpr)
 >  8. [Molino et al. 2024 ICSOC](#ican)
 
 <br>
