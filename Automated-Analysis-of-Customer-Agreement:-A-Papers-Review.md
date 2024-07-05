@@ -169,7 +169,8 @@ Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
 > `DOI/URL`: 10.1109/TSE.2021.3124332
 >
 > ### Summary
-> 
+> This paper presents a comprehensive approach to GDPR compliance by developing a **conceptual model** that defines essential metadata types for privacy policies and establishing a set of **criteria** for assessing their **completeness**. It introduces an **AI-based** tool, utilising NLP and ML, to automate the evaluation process, which is **empirically validated** using a dataset of 234 privacy policies, demonstrating high accuracy. Additionally, a **context-specific questionnaire** enhances the relevance and accuracy of the compliance checks, ensuring that assessments are tailored to the unique operational contexts of organisations. 
+>
 > 
 >### Analyses
 >
@@ -179,7 +180,7 @@ Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | |  |  |  | | | | |
+> | |  |  |  | gdpr-completeness-check | | | |
 >
 > ### Approach
 > * Phase A: Metadata Identification. Takes as an input a privacy
