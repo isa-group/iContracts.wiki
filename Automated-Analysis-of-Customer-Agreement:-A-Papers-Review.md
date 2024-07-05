@@ -186,18 +186,18 @@ In particular, they use the metrics and SLO definitions of the SLA and monitor w
 > * Automatically update billing if necessary 
 ><img width="929" alt="Screenshot 2024-07-05 at 20 04 02" src="https://github.com/isa-group/iContracts/assets/44238816/45a7b05c-d629-4e3c-bc02-8913bfd06911">
 > 
-> ### Code
+> #### Code
 >
 > `Code Url`: https://github.com/isa-group/billing-performance \
 > `Available`: Yes
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: Governify - poetisa \
 > `Url`: https://github.com/isa-group/governify-project-poetisa-render/tree/master \
 > `Available`: Yes
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`:  \
 > `Url`: https://github.com/isa-group/billing-performance/tree/master/exp5_2020-2-19/Datasets \
@@ -308,50 +308,6 @@ privacy policy.
 > `Name`: n/a \
 > `Url`: n/a \
 > `Available`: No
-
-<br>
-
->### General<a name="gdpr"></a>
->
-> `Paper title`: NLP-based Automated Compliance Checking of
-Data Processing Agreements against GDPR \
-> `Authors`:  Orlando Amaral, Muhammad Ilyas Azeem, Sallam
-Abualhaija, and Lionel C Briand \
-> `Publication`: IEEE Transactions on Software Engineering (TSC) \
-> `Year`: 2023 \
-> `DOI/URL`: https://doi.org/10.1109/TSE.2023.3288901
->
-> ### Summary
->
->
->### Analyses
->
-> `Mentions Automated Analysis`: \
-> `Analysis Type`: \
-> `Challenge`: 
->
-> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
-> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
->
-> ### Approach
->
-> 
-> #### Code
->
-> `Code Url`:  
-> `Available`:
-> 
-> #### Tools
-> 
-> `Name`: \
-> `Url`: \
-> `Available`:
->
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`:  \
-> `Available`:
 
 <br>
 
