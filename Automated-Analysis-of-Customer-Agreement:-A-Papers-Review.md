@@ -39,18 +39,18 @@
 > * Sentences Classiﬁcation. Taxonomy of SLOs: 1. Deﬁnition, 2. Value and 3. Not deﬁnition
 > * Formulas Identiﬁcation. If Definition: Mathematical formula and Textual formula
 >
-> ### Code
+> #### Code
 >
 > `Code Url`: n/a \
 > `Available`: No
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: n/a \
 > `Url`: n/a \
 > `Available`: No
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`: n/a \
 > `Url`: n/a \
@@ -87,12 +87,12 @@
 > * MLP trained to predict Privacy Icons given the text segment embedding.
 > * Document segments ranking algorithm, using embeddings, used to retrieve relevant information for QA (PriBot)
 > 
-> ### Code
+> #### Code
 >
 > `Code Url`: n/a \
 > `Available`: No
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: Polisis \
 > `Url`: n/a \
@@ -102,7 +102,7 @@
 > `Url`: n/a \
 > `Available`: No (was available in the past)
 > 
-> ### Datasets
+> #### Datasets
 > 
 > `Name`: OPP-115 \
 > `Url`: https://www.usableprivacy.org/data \
@@ -137,18 +137,18 @@ Intelligence and Law \
 >
 > * 
 >
->### Code
+>#### Code
 >
 > `Code Url`: n/a \
 > `Available`: No
 >
->### Tools
+>#### Tools
 >
 > `Name`: CLAUDETTE \
 > `Url`: http://claudette.eui.eu/demo/ \
 > `Available`: Yes
 >
->### Datasets
+>#### Datasets
 >
 > `Name`:      50 Terms of Service in English \
 > `Url`:       http://claudette.eui.eu/corpora/index.html \
@@ -191,18 +191,18 @@ privacy policy.
 >
 > <img width="1195" alt="CompAI" src="https://github.com/isa-group/iContracts/assets/44238816/f011dd0c-c85e-49ae-9017-721f42b430f2">
 >
-> ### Code
+> #### Code
 >
 > `Code Url`: https://figshare.com/articles/online_resource/CompAI/23676069?file=41711001 \
 > `Available`: Yes
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: CompAI \
 > `Url`: https://compai.uni.lu \
 > `Available`: Partially (controlled access)
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`: EvaluationSet \
 > `Url`: https://figshare.com/articles/online_resource/CompAI/23676069?file=41684754 \
@@ -243,18 +243,18 @@ privacy policy.
 > * Sparql queries
 ><img width="940" alt="framework_natolana" src="https://github.com/isa-group/iContracts/assets/44238816/faf00973-5834-47ac-bcfa-bf257e6b8e78">
 > 
-> ### Code
+> #### Code
 >
 > `Code Url`: https://www.proquest.com/openview/b8367eaa55597c7c14cff0f2e237a54e/1.pdf?pq-origsite=gscholar&cbl=18750&diss=y \
 > `Available`: Partial
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: n/a \
 > `Url`: n/a \
 > `Available`: No
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`: n/a \
 > `Url`: n/a \
@@ -287,18 +287,18 @@ Abualhaija, and Lionel C Briand \
 > ### Approach
 >
 > 
-> ### Code
+> #### Code
 >
 > `Code Url`:  
 > `Available`:
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: \
 > `Url`: \
 > `Available`:
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`:  \
 > `Url`:  \
@@ -332,18 +332,18 @@ Abualhaija, and Lionel C Briand \
 >
 > ![system_workflow](https://github.com/isa-group/iContracts/assets/44238816/eba02a66-1a40-49ce-b863-50782b6d8562)
 > 
-> ### Code
+> #### Code
 >
 > `Code Url`:  https://github.com/isa-group/iContracts \
 > `Available`: Yes
 > 
-> ### Tools
+> #### Tools
 > 
 > `Name`: iCan \
 > `Url`: n/a \
 > `Available`: No
 >
-> ### Datasets
+> #### Datasets
 > 
 > `Name`: slas-obligations-rights-sentences \
 > `Url`: https://huggingface.co/datasets/marmolpen3/slas-obligations-rights-sentences \
