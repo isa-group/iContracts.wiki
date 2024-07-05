@@ -233,7 +233,7 @@ privacy policy.
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
 > | Framework | SLA | Assessment |  Customer  | -  | *Key term extraction* | compare with standards | not explained |
 > | Framework | SLA | Assessment |  Customer  | compensations-detector  | table extraction    | Information extraction | web-scrapping, pattern-based |
-> | Framework | SLA | Assessment |  Customer  | definition-detector  | definition extraction    | Information extraction  | pattern-based |
+> | Framework | SLA | Assessment |  Customer  | slo-detector  | definition extraction    | Information extraction  | pattern-based |
 > | Framework | SLA | Assessment |  Customer  | *similar-terms-detector* | *skip-gram deep network model* | Text classification | Word2vec, skip-gram model |
 > | Framework | SLA | Assessment |  Customer  | obligations-rights-actor-detector  | deontic logic extractor     | Information extraction, Text classification  | pattern-based, nlp (POS tagging) |
 >
