@@ -10,6 +10,7 @@
 
 <br>
 
+> ## Summary of papers analysed
 >### General<a name="salmonada"></a>
 >
 > `Paper title`: Comprehensive Explanation of
@@ -63,7 +64,6 @@ SLA Violations at Runtime  \
 
 <br>
 
-> ## Summary of papers analysed
 > ### General <a name="slo-extractor"></a>
 >
 > `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
