@@ -15,7 +15,50 @@
 
 > ## Summary of papers analysed
 >
+>>### General<a name="sla-runtime-monitoring"></a>
 >
+> `Paper title`: Runtime monitoring of contract regulated web services \
+> `Authors`: Alessio Lomuscio, Wojciech Penczek, Monika Solanki and Maciej Szreter \
+> `Publication`: Fundamenta Informaticae \
+> `Year`: 2011 \
+> `DOI/URL`: http://dx.doi.org/10.3233/FI-2011-566
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: No \
+> `Analysis Type`: Dynamic  \
+> `Challenge`: (3) Monitoring and enforcement of CA.
+>
+> | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> | sla-compliance |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+
+<br>
+
 >### General<a name="salmonada"></a>
 >
 > `Paper title`: Comprehensive Explanation of
