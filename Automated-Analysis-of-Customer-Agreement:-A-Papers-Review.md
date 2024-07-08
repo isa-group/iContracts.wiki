@@ -25,7 +25,8 @@
 >
 > ### Summary
 > 
-> 
+> This paper explores a methodology for monitoring web services regulated by contracts using extended timed automata to encode contractual clauses. The authors develop a non-intrusive local monitoring framework that uses an API to verify in real-time whether the behaviors of the services comply with contractual obligations. The effectiveness of the approach is demonstrated through a case study in the vehicle repair domain, showing how contract violations and compliance can be detected through symbolic representation, without the need to store the entire state space in memory.
+>
 >### Analyses
 >
 > `Mentions Automated Analysis`: No \
@@ -34,27 +35,27 @@
 >
 > | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
-> | sla-compliance |  |  |  | | | | |
->
+> | contracts-compliance (limited) | fulfilment (or violation) of contractual obligations |  | execution | both | no tool | Constraint programming (timed automata) | timed automata |
+> 
 > ### Approach
-> * 
+> * It uses symbolic model checking, specifically by using Verics, a symbolic model checker for timed automata.
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`:
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`: 
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`: 
+> `Available`: No
 >
 
 <br>
