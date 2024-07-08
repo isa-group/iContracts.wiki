@@ -7,7 +7,7 @@
 >  6. [Lippi et al. 2019 ICAIL](#claudette)
 >  7. [Torre et al. 2020 RE](#AI-assisted)
 >  8. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
->  9. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
+>  9. [Amaral et al. 2022 IEEE TSE](#gdpr-privacy) 
 >  10. [Ganapathy et al. 2023 TSC](#rich_framework)
 >  11. [Molino et al. 2024 ICSOC](#ican)
 >  12. [A. García-Fernández et al. ICWE](#pricing4SaaS)
