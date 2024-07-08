@@ -9,7 +9,6 @@
 >  8. [Ganapathy et al. 2023 TSC](#rich_framework)
 >  9. [Molino et al. 2024 ICSOC](#ican)
 >  10. [A. García-Fernández et al. ICWE](#pricing4SaaS)
-in SaaS
 >  11. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
 
 <br>
@@ -29,7 +28,7 @@ SLA Violations at Runtime  \
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: No \
+> `Mentions Automated Analysis`: Yes, they talk about automated monitoring, but refer to another of their documents in which they mention automated analysis \
 > `Analysis Type`: Dynamic \
 > `Challenge`: (3) Monitoring and Enforcement of CA
 >
@@ -146,8 +145,8 @@ SLA Violations at Runtime  \
 > 
 > #### Code
 >
-> `Code Url`: n/a \
-> `Available`: No
+> `Code Url`: https://github.com/quanmou/polisis?tab=readme-ov-file \
+> `Available`: Yes
 > 
 > #### Tools
 > 
@@ -387,8 +386,7 @@ privacy policy.
 >
 > | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | iCan | SLA | Assessment |  Customer  | obligations-rights-detector  | -      | Text classification  | Sentence Embedding, LLM |
-> | iCan | SLA |Assessment |  Customer    | actor-identification  | -      |   | LLM |
+> | iCan | SLA | Assessment |  Customer  | obligations-rights-actor-detector  | -      | Text classification  | Sentence Embedding, LLM |
 >
 > ### Approach
 >
