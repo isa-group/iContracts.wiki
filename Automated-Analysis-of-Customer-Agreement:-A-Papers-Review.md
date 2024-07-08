@@ -1,14 +1,14 @@
 >## Contents
 >  1. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
->  1. [Muller et al. 2014 TSC](#salmonada)
->  2. [De Marco et al. 2016 CLOSER](#slo-extractor)
->  3. [Harkous et al. 2018 USENIX](#polisis)
->  4. [Lippi et al. 2019 ICAIL](#claudette)
->  5. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
->  6. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
->  6. [Ganapathy et al. 2023 TSC](#rich_framework)
->  8. [Molino et al. 2024 ICSOC](#ican)
->  9. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
+>  2. [Muller et al. 2014 TSC](#salmonada)
+>  3. [De Marco et al. 2016 CLOSER](#slo-extractor)
+>  4. [Harkous et al. 2018 USENIX](#polisis)
+>  5. [Lippi et al. 2019 ICAIL](#claudette)
+>  6. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
+>  7. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
+>  8. [Ganapathy et al. 2023 TSC](#rich_framework)
+>  9. [Molino et al. 2024 ICSOC](#ican)
+>  10. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
 
 <br>
 
