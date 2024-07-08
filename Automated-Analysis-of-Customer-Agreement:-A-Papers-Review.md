@@ -35,7 +35,7 @@
 >
 > | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
-> | contracts-compliance (limited) | fulfilment (or violation) of contractual obligations |  | execution | both | no tool | Constraint programming (timed automata) | timed automata |
+> | contracts-compliance | fulfilment (or violation) of contractual obligations |  | execution | both | no tool | Constraint programming (timed automata) | timed automata |
 > 
 > ### Approach
 > * It uses symbolic model checking, specifically by using Verics, a symbolic model checker for timed automata.
