@@ -62,6 +62,49 @@
 
 <br>
 
+>### General<a name="GaiusT"></a>
+>
+> `Paper title`:  \
+> `Authors`:  \
+> `Publication`:  \
+> `Year`:  \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
+
 >### General<a name="salmonada"></a>
 >
 > `Paper title`: Comprehensive Explanation of
@@ -260,6 +303,51 @@ Intelligence and Law \
 > `Available`: Yes
 
 <br>
+
+
+>### General<a name="AI-assisted"></a>
+>
+> `Paper title`:  \
+> `Authors`:  \
+> `Publication`:  \
+> `Year`:  \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
+
 
 >### General<a name="billing_life_cycle"></a>
 >
