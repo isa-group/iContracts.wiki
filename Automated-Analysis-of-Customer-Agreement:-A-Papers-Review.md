@@ -457,4 +457,87 @@ privacy policy.
 
 <br>
 
+>### General<a name="pricing4SaaS"></a>
+>
+> `Paper title`:  \
+> `Authors`:  \
+> `Publication`:  \
+> `Year`:  \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
 
+<br>
+
+>### General<a name="api-princing"></a>
+>
+> `Paper title`: Pricing4APIs: A rigorous model for RESTful API pricings  \
+> `Authors`: Rafael Fresno-Aranda, Pablo Fernandez, Antonio Gamez-Diaz, Amador Duran, Antonio Ruiz-Cortes \
+> `Publication`:  \
+> `Year`:  \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
