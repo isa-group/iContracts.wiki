@@ -81,7 +81,7 @@
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> | |  |  |  | | | web semantic | |
 >
 > ### Approach
 > * 
@@ -549,44 +549,45 @@ privacy policy.
 
 >### General<a name="pricing4SaaS"></a>
 >
-> `Paper title`:  \
-> `Authors`:  \
-> `Publication`:  \
-> `Year`:  \
-> `DOI/URL`: 
+> `Paper title`: Towards Pricing4SaaS: A Framework for Pricing-Driven Feature Toggling in SaaS \
+> `Authors`: Alejandro García-Fernández, José Antonio Parejo, Pablo Trinidad and Antonio Ruiz-Cortés \
+> `Publication`: Web Engineering \
+> `Year`: 2024 \
+> `DOI/URL`: https://doi.org/10.1007/978-3-031-62362-2_30
 >
 > ### Summary
-> 
+> This article presents an innovative approach to feature toggling, a vital technique that allows developers to enable or disable features at runtime. However, managing these toggles becomes complex when influenced by changing market dynamics, consumer preferences or pricing policies, especially when linked to user subscriptions. Traditional manual and coded methods fall short in dynamic environments, leading to technical debt and performance issues. To address these challenges, the paper introduces Pricing4SaaS, a centralised pricing configuration system that autonomously adjusts feature toggles based on pricing strategies and market conditions.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
+> `Mentions Automated Analysis`: No \
+> `Analysis Type`: dynamic  \
+> `Challenge`: (3) Monitoring and enforcement of CA.
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> |  price-consumption-analysis | Pricing-driven feature toggles | pricing | execution | both | Pricing4SaaS | rule-based | - |
 >
 > ### Approach
-> * 
+> * The Feature Checker component intercepts the request and uses the Pricing Service to evaluate the user's permissions based on a Yaml4SaaS specification. This YAML-based syntax models the rules and conditions of pricing, providing the necessary information to determine which features are available under specific circumstances.
 >
 > #### Code
 >
-> `Code Url`:  \
-> `Available`:
+> `Code Url`: https://github.com/isa-group/Pricing4React/tree/ICWE2024-Demo_Version \
+> `Code Url`: https://github.com/isa-group/Pricing4Java/tree/ICWE2024-Demo_Version \
+> `Available`: Yes
 > 
 > #### Tools
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
+> `Name`: petclinic-react (example of use) \
+> `Url`: https://github.com/isa-group/petclinic-react/tree/ICWE2024-Demo_Version \
+> `Available`: Partial
 >
 > #### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: Pricing4SaaS - Supplementary Material \
+> `Url`: https://zenodo.org/records/10292553 \
+> `Available`: Yes
 
 <br>
 
