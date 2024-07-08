@@ -8,7 +8,9 @@
 >  7. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
 >  8. [Ganapathy et al. 2023 TSC](#rich_framework)
 >  9. [Molino et al. 2024 ICSOC](#ican)
->  10. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
+>  10. [A. García-Fernández et al. ICWE](#pricing4SaaS)
+in SaaS
+>  11. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
 
 <br>
 
