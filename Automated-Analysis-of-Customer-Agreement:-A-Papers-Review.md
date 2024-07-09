@@ -366,47 +366,55 @@ Intelligence and Law \
 
 >### General<a name="AI-assisted"></a>
 >
-> `Paper title`:  \
-> `Authors`:  \
-> `Publication`:  \
-> `Year`:  \
-> `DOI/URL`: 
+> `Paper title`: An AI-assisted Approach for Checking the
+Completeness of Privacy Policies Against GDPR  \
+> `Authors`: Damiano Torre, Sallam Abualhaija, Mehrdad Sabetzadehb, and Lionel Briand. Katrien Baetens, Peter Goes, and Sylvie Forastier \
+> `Publication`: IEEE International Conference on Requirements Engineering \
+> `Year`: 2020 \
+> `DOI/URL`: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9218152
 >
 > ### Summary
-> 
-> 
->### Analyses
+> The paper tackles the problem of ensuring privacy policies meet the General Data Protection Regulation (GDPR) requirements by introducing an AI-assisted method to automatically check if these policies are complete. This method, developed with help from legal experts, includes:
+> * Conceptual Model: A framework to identify the necessary information that should be in privacy policies according to GDPR.
+> * AI-Assisted Classification: Using NLP and ML to sort and check the content of privacy policies for completeness.
+> * Evaluation: Testing the method on 24 privacy policies showed it effectively found 45 out of 47 missing elements, achieving 85% accuracy and 96% success in identifying issues.
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
+> This method improves the process of checking GDPR compliance by making it faster and reducing mistakes compared to manual checks.
 >
-> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
-> |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> ### Analyses
+>
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`: Static \
+> `Challenge`: (1) In Depth Analysis of CA
+>
+> | Operation | Alt. name | Artifact | Activities | Role | Tool | Paradigm | Approach |
+> |-----------|-----------|----------|------------|------|------|---------|--------|
+> | gdpr-compliance | Completeness against GDPR, Check privacy policy completeness | ToS         | Creation, Assessment           | Consumer, Provider     | unnamed     | NLP                  | Word embedding, SVM, Keyword base search         |
 >
 > ### Approach
-> * 
 >
-> #### Code
+> * Firstly, they build a conceptual model to check the compliance against GDPR. They identify the metadata types needed to complete this task.
+> * Secondly, employing SOTA NLP techniques, they build multiple ML models to extract the metadata from text segments.
+> * Lastly, the use the metadata to check Privacy Policy completeness against GDPR.
 >
-> `Code Url`:  \
-> `Available`:
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
+> ### Code
 >
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Code Url`: n/a \
+> `Available`: No
+>
+> ### Tools
+>
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
+>
+> ### Datasets
+>
+> `Name`: 234 privacy policies from the fund domain \
+> `Url`: n/a \
+> `Available`: No
 
 <br>
-
 
 >### General<a name="billing_life_cycle"></a>
 >
