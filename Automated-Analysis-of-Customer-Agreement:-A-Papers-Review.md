@@ -173,36 +173,41 @@ SLA Violations at Runtime  \
 >
 > ### Summary
 > 
-> 
+> This paper introduces GaiusT, a tool designed for the semantic annotation of legal documents to ensure compliance with relevant regulations. The tool leverages a modified version of the Cerno framework to address the complex structure and semantics of legal texts, integrating deontic logic concepts such as rights and obligations into its operational framework. GaiusT automates the extraction of these legal concepts through a detailed process that includes structural analysis, semantic tagging, and the handling of cross-references within documents.
+>
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
+> `Mentions Automated Analysis`: Yes, they talk about automatic analysis in legal documents \
+> `Analysis Type`:  static  \
+> `Challenge`: (1) In-depth Analysis of CA
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | web semantic | |
+> | legal-requirements-identification  |  | CA | creation/assessment | both | GaiusT | web semantic |  |
 >
 > ### Approach
-> * 
+> * Hierarchical Structure Parsing (Structural Decomposition Analysis): To identify and categorize the physical and logical structure of legal documents.
+> * Semantic Content Annotation (Deontic Semantic Tagging): To identify and label specific legal concepts such as rights, obligations, exceptions, and conditions within the text.
+> * Legal Concept Linking (Conceptual Relational Mapping): To create relational links between annotated concepts and to map these onto a structured database.
+> * Semantic Rule Application (Rule-Based Semantic Application): To automate the application of semantic rules to the text, enhancing consistency and reducing manual effort.
+> 
 >
 > #### Code
 >
-> `Code Url`:  \
-> `Available`:
+> `Code Url`:  https://www.codeproject.com/Articles/14170/Extract-Text-from-PDF-in-C-100-NET \
+> `Available`: Some part
 > 
 > #### Tools
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
+> `Name`: GaiusT \
+> `Url`: https://docs.google.com/file/d/0B7VFCr6GDi-sZE10MWJfRTRkYWc/edit?usp=sharing \
+> `Available`: Not now
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 
 <br>
 
