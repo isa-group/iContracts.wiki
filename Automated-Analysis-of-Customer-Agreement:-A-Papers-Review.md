@@ -405,6 +405,50 @@ In particular, they use the metrics and SLO definitions of the SLA and monitor w
 
 <br>
 
+>### General<a name="rationale"></a>
+>
+> `Paper title`:  \
+> `Authors`:  \
+> `Publication`:  \
+> `Year`:  \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
+
+
 >### General<a name="gdpr-privacy"></a>
 >
 > `Paper title`: AI-enabled Automation for Completeness
