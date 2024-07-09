@@ -628,8 +628,7 @@ privacy policy.
 > `DOI/URL`: https://doi.org/10.1007/978-3-031-29315-3_7
 >
 > ### Summary
-> 
->
+>This paper introduces the concept of Constraint-Aware Microservice Architectures (LAMAs), which are designed to operate efficiently within the constraints of external API pricing schemes and system capacity limits. The challenges associated with manual analysis of such complex systems are discussed and an automated approach using Constraint Satisfaction and Optimisation Problem (CSOP) techniques is proposed. Through detailed analysis, including the use of metrics, timing and cost dimensions, the paper demonstrates how software architects and DevOps can use this approach to optimise the performance and operational costs of LAMAs. The approach is exemplified by operations that calculate maximum request capacities, minimise costs and determine minimum operational time, ultimately aiding strategic decision-making and improving system scalability and reliability.
 >
 > ### Analyses
 >
@@ -639,27 +638,29 @@ privacy policy.
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> | capacity-analysis |   | pricing | assessment | customer |  | Constraint programming (CSOP) |  |
 >
 > ### Approach
-> * 
+> * Description of the LAMA to be analysed, JSON format
+> * Define three auxiliary operations to set up the CSOP frame
+> * Answer the questions using the above analysis operation. Optimisation of key operational parameters such as request capacity, operational cost and time.
 >
 > #### Code
 >
-> `Code Url`:  \
-> `Available`:
+> `Code Url`: https://deepnote.com/workspace/rafael-fresno-ab85b312-0a6a-4a0d-8975-786d40a9e336/project/Smart-LAMA-API-GECON-8434c9b6-8af5-4c17-9f8e-4ba950d39fce/%2Fnotebook.ipynb \
+> `Available`: Yes
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`: 
+> `Available`: Not now
 >
 > #### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: Supplementary Material \
+> `Url`: https://zenodo.org/records/7025642 \
+> `Available`: It is not a dataset, other information
 
 <br>
 
