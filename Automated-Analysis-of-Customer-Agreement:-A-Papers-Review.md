@@ -1,7 +1,7 @@
 >## Contents
 >  1. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
->  2. [Zeni et al. 2013 REQUIR ENG](#GaiusT)
->  3. [Muller et al. 2014 TSC](#salmonada)
+>  2. [Muller et al. 2014 TSC](#salmonada)
+>  3. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
 >  4. [De Marco et al. 2016 CLOSER](#slo-extractor)
 >  5. [Harkous et al. 2018 USENIX](#polisis)
 >  6. [Lippi et al. 2019 ICAIL](#claudette)
@@ -59,49 +59,6 @@
 > `Url`: \
 > `Available`: No
 >
-
-<br>
-
->### General<a name="GaiusT"></a>
->
-> `Paper title`:  \
-> `Authors`:  \
-> `Publication`:  \
-> `Year`:  \
-> `DOI/URL`: 
->
-> ### Summary
-> 
-> 
->### Analyses
->
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
->
-> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
-> |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | web semantic | |
->
-> ### Approach
-> * 
->
-> #### Code
->
-> `Code Url`:  \
-> `Available`:
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
->
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
 
 <br>
 
@@ -205,6 +162,50 @@ SLA Violations at Runtime  \
 
 <br>
 
+
+>### General<a name="GaiusT"></a>
+>
+> `Paper title`: GaiusT: supporting the extraction of rights and obligations for regulatory compliance \
+> `Authors`: Nicola Zeni, Nadzeya Kiyavitskaya, Luisa Mich, James R. Cordy and John Mylopoulos \
+> `Publication`: Requirements Engineering \
+> `Year`: 2015 \
+> `DOI/URL`: https://doi.org/10.1007/s00766-013-0181-8
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`:   \
+> `Challenge`: 
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | web semantic | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
+
 >### General<a name="polisis"></a>
 >
 > `Paper title`: Polisis: Automated Analysis and Presentation of Privacy Policies Using Deep Learning \
@@ -225,7 +226,7 @@ SLA Violations at Runtime  \
 >
 > | Tool    | Artifact | Operation                | Atl. name                    | Task type             | Approach                |
 > |---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | Polisis | ToS      | privacy-policy-analysis  | Privacy Icon Prediction      | Text classification   | Sentence Embedding, MLP |
+> | Polisis | ToS      | gdpr-compliance          | Privacy Icon Prediction      | Text classification   | Sentence Embedding, MLP |
 > | PriBot  | ToS      | question-anwsering       | Free-form Question-Answering | Information Retrieval | Sentence Embedding      |
 >
 > ### Approach
@@ -632,3 +633,10 @@ privacy policy.
 > `Available`:
 
 <br>
+
+|             | NLP         | NLP         | NLP                || CP    | CP                    || Rule-Based   | Rule-Based || Web Semantic  |
+|-------------|------------|--------------|-------------------|-|-------|----------------------|-|------|-------|-|-----------------------|
+|             |[Lippi et al.](#claudette)|[Torre et al.](#AI-assisted)| [Amaral et al.](#gdpr-privacy)  | | [Lomuscio et al.](#sla-runtime-monitoring) | [Muller et al.](#salmonada)| | [Garcia et al.](#billing_life_cycle) | [A. García-Fernández et al.](#pricing4SaaS) | | [Ganapathy et al.](#rich_framework) |
+||
+|gdpr-compliance|          | +            | +            ||       |         ||       |      ||          |
+|sla-compliance |          |              |              || +     | +       || +     |      ||          |
