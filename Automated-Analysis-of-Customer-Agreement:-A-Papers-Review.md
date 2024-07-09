@@ -188,9 +188,10 @@ SLA Violations at Runtime  \
 > ### Approach
 > * Hierarchical Structure Parsing (Structural Decomposition Analysis): To identify and categorize the physical and logical structure of legal documents.
 > * Semantic Content Annotation (Deontic Semantic Tagging): To identify and label specific legal concepts such as rights, obligations, exceptions, and conditions within the text.
-> * Legal Concept Linking (Conceptual Relational Mapping): To create relational links between annotated concepts and to map these onto a structured database.
+> * Legal Concept Linking (Conceptual Relational Mapping): To create relational links between annotated concepts and to map these onto a structured database. Right, obligat., anti-right, anti-obligat., actor, action, resource, constraint and policy.
 > * Semantic Rule Application (Rule-Based Semantic Application): To automate the application of semantic rules to the text, enhancing consistency and reducing manual effort.
 > 
+><img width="997" alt="GaiusT" src="https://github.com/isa-group/iContracts/assets/44238816/5f704658-9730-4395-a500-567744511e27">
 >
 > #### Code
 >
