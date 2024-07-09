@@ -80,9 +80,9 @@ SLA Violations at Runtime  \
 > `Analysis Type`: Dynamic \
 > `Challenge`: (3) Monitoring and Enforcement of CA
 >
-> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
-> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | SALMonADA | SLA | Execution | Consumer | sla-compliance | SLA Violation, violation detection, detection and explanation of violations | CSP | CSP based techniques|
+> |Operation | Atl. name  | Artifact| Activities | Role | Tool | Paradigm             | Approach                |
+> |---------|----------|---------|----------|----------|----------------------------- |-----------------------|-------------------------|
+> | sla-compliance | SLA Violation, violation detection, detection and explanation of violations | SLA | Execution | Consumer | SALMonADA | Constraint programming (CSP) | CSP based techniques|
 >
 > ### Approach
 >
@@ -133,10 +133,10 @@ SLA Violations at Runtime  \
 > `Analysis Type`:  Static \
 > `Challenge`: (1) In-depth Analysis of CA
 >
-> | Tool    | Artifact| Activities | Role | Operation                | Atl. name                    | Task type             | Approach                |
-> |---------|----------|---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> |unnamed | SLA | creation/assessment | both | SLO-detector |  Sentences Classiﬁcation | Text classification | GATE, SVM|
-> |unnamed | SLA | creation/assessment | both |SLO-formula-detector |  Formulas Identiﬁcation  | Text classification | GATE, SVM|
+> | Operation              | Atl. name  | Artifact| Activities | Role | Tool        | Paradigm             | Approach                |
+> |-------------------------|----------|---------|----------|---------|------------- |-----------------------|-------------------------|
+> |SLO-detector |  Sentences Classiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
+> |SLO-formula-detector |  Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
 >
 > ### Approach
 > * Preprocessing the Agreement
@@ -230,16 +230,16 @@ SLA Violations at Runtime  \
 > `Analysis Type`: Static \
 > `Challenge`: (1) In-depth Analysis of CA
 >
-> | Tool    | Artifact | Operation                | Atl. name                    | Task type             | Approach                |
-> |---------|----------|--------------------------|----------------------------- |-----------------------|-------------------------|
-> | Polisis | ToS      | gdpr-compliance          | Privacy Icon Prediction      | Text classification   | Sentence Embedding, MLP |
-> | PriBot  | ToS      | question-anwsering       | Free-form Question-Answering | Information Retrieval | Sentence Embedding      |
+> | Operation       | Atl. name      | Artifact | Activities | Role |  Tool          | Paradigm      | Approach       |
+> |-----------------|----------------|----------|------------|------|----------------|----------------|----------------|
+> |gdpr-compliance|Privacy Icon Prediction| ToS  | creation/assessment | both |Polisis | NLP   | Sentence Embedding, MLP |
+> | privacy-question-anwsering | Free-form Question-Answering  | ToS | creation/assessment | both | PriBot  | NLP   | Sentence Embedding      |
 >
 > ### Approach
 >
 > * Custom language model trained with 130K privacy policy documents to produce high quality text embeddings.
 > * MLP trained to predict Privacy Icons given the text segment embedding.
-> * Document segments ranking algorithm, using embeddings, used to retrieve relevant information for QA (PriBot)
+> * Document segments ranking algorithm, using embeddings, used to retrieve relevant information for QA (PriBot), Information Retrieval.
 > 
 > #### Code
 >
@@ -283,9 +283,9 @@ Intelligence and Law \
 > `Analysis Type`: Static \
 > `Challenge`: (2) Ensuring Compliance of the CA with Regulations
 >
->| Tool      | Artifact | Operation              | Atl. name                          | Task type           | Approach |
->|-----------|----------|------------------------|------------------------------------|---------------------|----------|
->| CLAUDETTE | ToS      | unfair-terms-detection | Potentially Unfair Terms Detection | Text classification | SVM      |
+> | Operation       | Atl. name      | Artifact | Activities | Role |  Tool          | Paradigm     | Approach       |
+> |-----------------|----------------|----------|------------|------|----------------|----------------|----------------|
+>| unfair-terms-detection | Potentially Unfair Terms Detection | ToS | creation/assessment |  both  | CLAUDETTE | NLP | SVM |
 >
 >### Approach
 >
