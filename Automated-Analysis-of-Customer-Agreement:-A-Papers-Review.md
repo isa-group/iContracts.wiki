@@ -638,10 +638,10 @@ privacy policy.
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | capacity-analysis |   | pricing | assessment | customer |  | Constraint programming (CSOP) |  |
+> | capacity-analysis |   | pricing | assessment | customer | Smart LAMA | Constraint programming (CSOP) |  |
 >
 > ### Approach
-> * Description of the LAMA to be analysed, JSON format
+> * Description of the LAMA to be analysed, JSON based format, LAMA-DL
 > * Define three auxiliary operations to set up the CSOP frame
 > * Answer the questions using the above analysis operation. Optimisation of key operational parameters such as request capacity, operational cost and time.
 >
