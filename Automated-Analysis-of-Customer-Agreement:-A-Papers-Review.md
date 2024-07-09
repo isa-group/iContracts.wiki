@@ -280,11 +280,11 @@ SLA Violations at Runtime  \
 >
 > `Mentions Automated Analysis`: Yes (used in the titles) \
 > `Analysis Type`: Static \
-> `Challenge`: (1) In-depth Analysis of CA
+> `Challenge`: (1) In-depth Analysis of CA and (2) Ensuring Compliance of the CA with Regulations
 >
 > | Operation       | Atl. name      | Artifact | Activities | Role |  Tool          | Paradigm      | Approach       |
 > |-----------------|----------------|----------|------------|------|----------------|----------------|----------------|
-> |gdpr-compliance|Privacy Icon Prediction| ToS  | creation/assessment | both |Polisis | NLP   | Sentence Embedding, MLP |
+> | gdpr-compliance|Privacy Icon Prediction| ToS  | creation/assessment | both |Polisis | NLP   | Sentence Embedding, MLP |
 > | privacy-question-anwsering | Free-form Question-Answering  | ToS | creation/assessment | both | PriBot  | NLP   | Sentence Embedding      |
 >
 > ### Approach
@@ -385,7 +385,7 @@ Completeness of Privacy Policies Against GDPR  \
 >
 > `Mentions Automated Analysis`: Yes \
 > `Analysis Type`: Static \
-> `Challenge`: (1) In Depth Analysis of CA
+> `Challenge`:  (2) Ensuring Compliance of the CA with Regulations
 >
 > | Operation | Alt. name | Artifact | Activities | Role | Tool | Paradigm | Approach |
 > |-----------|-----------|----------|------------|------|------|---------|--------|
