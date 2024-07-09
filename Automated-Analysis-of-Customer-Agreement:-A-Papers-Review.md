@@ -618,6 +618,49 @@ privacy policy.
 > `Available`: No
 
 <br>
+>### General<a name="semi-automated-capacity"></a>
+>
+> `Paper title`: Semi-automated Capacity Analysis of Limitation-Aware Microservices Architectures  \
+> `Authors`: Rafael Fresno-Aranda, Pablo Fernandez, Amador Duran, Antonio Ruiz-Cortes \
+> `Publication`: Economics of Grids, Clouds, Systems, and Services \
+> `Year`: 2023 \
+> `DOI/URL`: https://doi.org/10.1007/978-3-031-29315-3_7
+>
+> ### Summary
+> 
+>
+>
+> ### Analyses
+>
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`: Static \
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | |  |  |  | | | | |
+>
+> ### Approach
+> * 
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+
+<br>
 
 >### General<a name="ican"></a>
 >
