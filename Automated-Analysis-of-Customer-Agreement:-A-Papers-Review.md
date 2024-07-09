@@ -466,44 +466,49 @@ In particular, they use the metrics and SLO definitions of the SLA and monitor w
 
 >### General<a name="rationale"></a>
 >
-> `Paper title`:  \
-> `Authors`:  \
-> `Publication`:  \
-> `Year`:  \
-> `DOI/URL`: 
+> `Paper title`: Detecting and explaining unfairness in consumer contracts
+through memory networks  \
+> `Authors`: Federico Ruggeri, Francesca Lagioia, Marco Lippi y Paolo Torroni \
+> `Publication`: Artifcial Intelligence and Law \
+> `Year`: 2022 \
+> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-021-09288-2
 >
 > ### Summary
-> 
-> 
->### Analyses
+> In this study, Ruggeri et. all tackle the issue of identifying unfairness in consumer contracts using memory-augmented neural networks (MANNs). They emphasize the shortcomings of current data-driven AI methods, particularly their lack of explainability, and propose utilizing legal rationales to improve both the accuracy of classifications and the comprehensibility of AI results. The research shows that incorporating rationales into MANNs offers meaningful, natural language explanations for potentially unfair clauses in terms of service (ToS) documents. By training their model on a substantial dataset of annotated ToS, the authors achieved notable enhancements over conventional methods. This strategy not only helps legal experts and consumers grasp AI decisions but also indicates a wider potential for automated legal text analysis.
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
+> ### Analyses
 >
-> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
-> |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`: Static \
+> `Challenge`: (1) In Depth Analysis of CA
+>
+> | Operation | Alt. name | Artifact | Activities | Role | Tool | Paradigm | Approach |
+> |-----------|-----------|----------|------------|------|------|---------|--------|
+> | unfair-terms-detection | Unfair clause detection | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
+> | legal-rationale | Legal rationale | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
 >
 > ### Approach
-> * 
 >
-> #### Code
+> * This work is from the same authors of CLAUDETTE. It uses a similar framework. The dataset (ToS 100) is an extension of CLAUDETTE's origianl ToS 50 dataset.
+> * Builds a list of legal rationales with the aid of field experts.
+> * Use a MANN neural network that has the rationales encoded (memmory). It allows the model to get better results in terms of accuracy and recall, as well as to find the legal rationale that best suits the given sentence to be classified.
 >
-> `Code Url`:  \
-> `Available`:
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
+> ### Code
 >
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Code Url`: https://github.com/federicoruggeri/Memnet_ToS \
+> `Available`: Yes
+>
+> ### Tools
+>
+> `Name`: CLAUDETTE \
+> `Url`: http://claudette.eui.eu/demo/ \
+> `Available`: Yes
+>
+> ### Datasets
+>
+> `Name`: ToS 100 \
+> `Url`: https://github.com/federicoruggeri/Memnet_ToS \
+> `Available`: Yes
 
 <br>
 
