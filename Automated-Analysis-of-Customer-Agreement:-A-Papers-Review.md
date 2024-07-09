@@ -216,6 +216,54 @@ SLA Violations at Runtime  \
 
 <br>
 
+>### General<a name="a-sla"></a>
+>
+> `Paper title`: Automating Cloud Service Level Agreements using Semantic Technologies  \
+> `Authors`: Karuna Pande Joshi and Claudia Pearce   \
+> `Publication`: IEEE International Conference on Cloud Engineering \
+> `Year`: 2015 \
+> `DOI/URL`: 10.1109/IC2E.2015.63
+>
+> ### Summary
+>
+>The article addresses the automation of SLA management in the cloud using semantic technologies such as OWL, RDF and SPARQL. Traditionally, these agreements are managed manually using text documents, which requires considerable effort to monitor the performance of cloud services against agreed metrics. The authors present an ontology for cloud service SLAs and a prototype that demonstrates how SLA metrics can be automatically extracted from the terms of service available on cloud service providers' websites, with the aim of reducing the manual workload and increasing the accuracy and efficiency of these processes.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: No \
+> `Analysis Type`: static \
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
+> |----------|----------|---------|------------|------|----|---------|---------|
+> | SLA-metrics-extraction | extract SLA measures | SLA | creation/assessment | both | unnamed | Semantic Web | OWL, RDF y SPARQL |
+>
+> ### Approach
+> * Document Downloading: The system begins by downloading publicly available SLA or customer agreement documents from cloud providers' websites.
+> * Automatic Term Extraction: The system automatically extracts terms from the document, such as uptime, availability, payment, etc. These terms are identified using keyword searches and pattern recognition techniques.
+> * Mapping to Ontology: The extracted terms are then mapped to a pre-defined cloud SLA ontology. 
+>
+><img width="429" alt="sla" src="https://github.com/isa-group/iContracts/assets/44238816/403ee8a5-1b91-45fb-bb93-b4d0196d87af">
+>
+> #### Code
+>
+> `Code Url`: https://ebiquity.umbc.edu/resource/html/id/344/Ontology-for-Cloud-Services-SLA-Service-Level-Agreement- \
+> `Available`: Ontology code
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: No
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: No
+
+<br>
+
 >### General<a name="polisis"></a>
 >
 > `Paper title`: Polisis: Automated Analysis and Presentation of Privacy Policies Using Deep Learning \
@@ -287,9 +335,9 @@ Intelligence and Law \
 > `Analysis Type`: Static \
 > `Challenge`: (2) Ensuring Compliance of the CA with Regulations
 >
-> | Operation       | Atl. name      | Artifact | Activities | Role |  Tool          | Paradigm     | Approach       |
+> | Operation       | Atl. name      | Artifact | Activities | Role |  Tool          | Paradigm       | Approach       |
 > |-----------------|----------------|----------|------------|------|----------------|----------------|----------------|
->| unfair-terms-detection | Potentially Unfair Terms Detection | ToS | creation/assessment |  both  | CLAUDETTE | NLP | SVM |
+> | unfair-terms-detection | Potentially Unfair Terms Detection | ToS | creation/assessment |  both  | CLAUDETTE | NLP | SVM |
 >
 >### Approach
 >
