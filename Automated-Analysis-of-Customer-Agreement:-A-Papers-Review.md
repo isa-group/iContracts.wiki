@@ -773,27 +773,27 @@ privacy policy.
 >
 > | Operation| Atl. name | Artifact | Activities | Role |Tool| Paradigm| Approach|
 > |----------|-----------|----------|------------|------|----|---------|---------|
-> | |  | pricing | creation/assessment | both | sla4oai-analyzer |  | |
+> | pricing-consistency |  validity operation | pricing | creation/assessment | both | sla4oai-analyzer |  | |
 >
 > ### Approach
 > * 
 >
 > #### Code
 >
-> `Code Url`:  \
-> `Available`:
+> `Code Url`: https://github.com/isa-group/sla4oai-analyzer \
+> `Available`: Yes
 > 
 > #### Tools
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`: 
+> `Name`: sla4oai-analyzer \
+> `Url`: https://zenodo.org/records/8427768 \
+> `Available`: A command-line tool prototype
 >
 > #### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: Pricing4APIs dataset \
+> `Url`: https://zenodo.org/records/8428052 \
+> `Available`: Yes
 
 <br>
 
