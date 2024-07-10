@@ -752,7 +752,7 @@ privacy policy.
 
 <br>
 
->### General<a name="api-princing"></a>
+>### General<a name="pricing4APIs"></a>
 >
 > `Paper title`: Pricing4APIs: A rigorous model for RESTful API pricings  \
 > `Authors`: Rafael Fresno-Aranda, Pablo Fernandez, Antonio Gamez-Diaz, Amador Duran, Antonio Ruiz-Cortes \
