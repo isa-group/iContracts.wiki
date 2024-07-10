@@ -773,11 +773,13 @@ privacy policy.
 >
 > | Operation| Atl. name | Artifact | Activities | Role |Tool| Paradigm| Approach|
 > |----------|-----------|----------|------------|------|----|---------|---------|
-> | pricing-consistency |  validity operation | pricing | creation/assessment | both | sla4oai-analyzer |  | |
+> | pricing-consistency |  pricing validity | pricing | creation/assessment | both | sla4oai-analyzer | rules-based, validity criteria (?) | |
 >
 > ### Approach
-> * 
->
+> * Development of the Pricing4APIs Model 
+> * SLA4OAI Serialisation
+> * Validation Tool (sla4oai-analyzer)
+> * Validation of the Model through analysis of real APIs
 > #### Code
 >
 > `Code Url`: https://github.com/isa-group/sla4oai-analyzer \
