@@ -194,7 +194,7 @@ SLA Violations at Runtime  \
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | SLA-metrics-extraction | extract SLA measures | SLA | creation/assessment | both | unnamed | Semantic Web | OWL, RDF y SPARQL |
+> | metrics-detection | extract SLA measures | SLA | creation/assessment | both | unnamed | Semantic Web | OWL, RDF y SPARQL |
 >
 > ### Approach
 > * Document Downloading: The system begins by downloading publicly available SLA or customer agreement documents from cloud providers' websites.
@@ -242,8 +242,7 @@ SLA Violations at Runtime  \
 >
 > | Operation              | Atl. name  | Artifact| Activities | Role | Tool        | Paradigm             | Approach                |
 > |-------------------------|----------|---------|----------|---------|------------- |-----------------------|-------------------------|
-> |SLO-detector |  Sentences Classiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
-> |SLO-formula-detector |  Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
+> | SLO-detection |  Sentences Classiﬁcation, Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
 >
 > ### Approach
 > * Preprocessing the Agreement
@@ -590,13 +589,12 @@ privacy policy.
 > `Analysis Type`:  Static \
 > `Challenge`: (1) In-depth Analysis of CA
 
-> | Operation  | Atl. name | Artifact| Activities | Role |       Tool         | Task type             | Approach                |
+> | Operation  | Atl. name | Artifact| Activities | Role |       Tool         | Paradigm           | Approach                |
 > |------------|----------|---------|----------|---------|--------------------|-----------------------|-------------------------|
-> |  -  | *Key term extraction*| SLA | Assessment |  Customer  | | compare with standards | not explained |
-> | compensations-detector  | table extraction | SLA | Assessment |  Customer  |    | Information extraction | web-scrapping, pattern-based|
-> | definition extraction    | Information extraction | SLA | Assessment |  Customer  | slo-detector  |   | pattern-based |
-> | *similar-terms-detector* | *skip-gram deep network model*  | SLA | Assessment |  Customer  | | Text classification | Word2vec, skip-gram model |
-> | obligations-rights-actor-detector  | deontic logic extractor | SLA | Assessment |  Customer  | | Information extraction, Text classification  | pattern-based, nlp (POS tagging) |
+> | metrics-detection | table extraction | SLA | Assessment |  Customer  |    | NLP | web-scrapping, pattern-based|
+> | definitions-detection    | Information extraction | SLA | Assessment |  Customer  |  |  NLP | pattern-based |
+> | *similar-terms-detection* | *skip-gram deep network model*  | SLA | Assessment |  Customer  | | NLP | Word2vec, skip-gram model |
+> | obligations-rights-actor-detection  | deontic logic extractor | SLA | Assessment |  Customer  | NLP | pattern-based, nlp (POS tagging) |
 >
 > ### Approach
 > * Text preprocesing - web scrapping or pdf reader 
@@ -815,25 +813,25 @@ privacy policy.
 <br>
 
 >### General
+>
 >| Paper                                          | Operation             | Paradigm               |
 >|------------------------------------------------|-----------------------|------------------------|
 >| 1. [Lomuscio et al.](#sla-runtime-monitoring)  | contracts-compliance  | Constraint programming |
 >| 2. [Muller et al.](#salmonada)                 | sla-compliance        | Constraint programming |
->| 3. [Zeni et al.](#GaiusT)                      | legal-requirements-identification | web semantic |
->| 4. [Pande Joshi et](#a-sla)                    | SLA-metrics-extraction | web semantic |
->| 5. [De Marco et al. ](#slo-extractor)          | SLO-detector and SLO-formula-detector | Classic NLP |
+>| 3. [Zeni et al.](#GaiusT)                      | legal-requirements-detection | web semantic |
+>| 4. [Pande Joshi et](#a-sla)                    | metrics-detection | web semantic |
+>| 5. [De Marco et al. ](#slo-extractor)          | SLO-detection | Classic NLP |
 >| 6. [Harkous et al.](#polisis)                  | gdpr-compliance and privacy-question-anwsering | NLP |
 >| 7. [Lippi et al.](#claudette)                  | unfair-terms-detection | Classic NLP |
 >| 8. [Torre et al.](#AI-assisted)                | gdpr-compliance  | Classic NLP |
 >| 9. [Garcia et al.](#billing_life_cycle)        | sla-compliance and sla-driven-billing | logical operators and rules-based |
 >| 10. [F. Ruggeri et al.](#rationale)            | unfair-terms-detection and legal-rationale | Classic NLP |
 >| 11. [Amaral et al.](#gdpr-privacy)             | gdpr-compliance | Classic NLP |
->| 12. [Ganapathy et al.](#rich_framework)        |  | Classic NLP and web semantic  |
+>| 12. [Ganapathy et al.](#rich_framework)        | metrics-detection, definitions-detection, obligations-rights-actor-detection, similar-terms-detection  | Classic NLP and web semantic  |
 >| 13. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis | Constraint programming |
->| 14. [Molino et al.](#ican)                     | obligations-rights-actor-detector | NLP |
+>| 14. [Molino et al.](#ican)                     | obligations-rights-actor-detection | NLP |
 >| 15. [A. García-Fernández et al.](#pricing4SaaS)| price-consumption-analysis | rule-based |
 >| 16. [Fresno et al.](#pricing4APIs)             | pricing-consistency |  |
-
 
 
 
