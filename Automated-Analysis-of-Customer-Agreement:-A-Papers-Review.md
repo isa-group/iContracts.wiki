@@ -804,11 +804,23 @@ privacy policy.
 
 > ## Summary of results obtained<a name="results"></a>
 >
->|             | NLP         | NLP         | NLP                || CP    | CP                    || Rule-Based   | Rule-Based || Web Semantic  |
->|-------------|------------|--------------|-------------------|-|-------|----------------------|-|------|-------|-|-----------------------|
->|             |[Lippi et al.](#claudette)|[Torre et al.](#AI-assisted)| [Amaral et al.](#gdpr-privacy)  | | [Lomuscio et al.](#sla-runtime-monitoring) | [Muller et al.](#salmonada)| | [Garcia et al.](#billing_life_cycle) | [A. García-Fernández et al.](#pricing4SaaS) | | [Ganapathy et al.](#rich_framework) |
->|gdpr-compliance|          | +            | +            ||       |         ||       |      ||          |
->|sla-compliance |          |              |              || +     | +       || +     |      ||          |
+>| | NLP | NLP | NLP | NLP | NLP | NLP | NLP | NLP || CP | CP | CP || Rule-Based | Rule-Based| Rule-Based || Web Semantic | Web Semantic |
+>|-|-----|-----|-----|-----|-----|-----|-----|-----|-|---|----|----|-|-----------|-----------|-----------|-|---------|---------|
+>| |[De Marco et al. ](#slo-extractor)|[Harkous et al.](#polisis)| [Lippi et al.](#claudette)| [Torre et al.](#AI-assisted) | [F. Ruggeri et al.](#rationale) | [Amaral et al.](#gdpr-privacy) | [Ganapathy et al.](#rich_framework) | [Molino et al.](#ican) | | [Lomuscio et al.](#sla-runtime-monitoring) | [Muller et al.](#salmonada) | [Fresno et al.](#semi-automated-capacity) | | [Garcia et al.](#billing_life_cycle) | [A. García-Fernández et al.](#pricing4SaaS) | [Fresno et al.](#pricing4APIs) | | [Zeni et al.](#GaiusT) | [Pande Joshi et](#a-sla) |
+>|contracts-compliance                |   |   |   |   |   |   |   |   || + |   |   ||   |   |   ||   |   |
+>|sla-compliance                      |   |   |   |   |   |   |   |   || + | + |   || + |   |   ||   |   |
+>|legal-requirements-detection        |   |   |   |   |   |   |   |   ||   |   |   ||   |   |   || + |   |
+>|metrics-detection                   | + |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   | + |
+>|gdpr-compliance                     |   | + |   | + |   | + |   |   ||   |   |   ||   |   |   ||   |   |
+>|privacy-question-anwsering          |   | + |   |   |   |   |   |   ||   |   |   ||   |   |   ||   |   |
+>|unfair-terms-detection              |   |   | + |   | + |   |   |   ||   |   |   ||   |   |   ||   |   |
+>|sla-driven-billing                  |   |   |   |   |   |   |   |   ||   |   |   || + |   |   ||   |   |
+>|definitions-detection               |   |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   |   |
+>|similar-terms-detection             |   |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   |   |
+>|obligations-rights-actor-detection  |   |   |   |   |   |   | + | + ||   |   |   ||   |   |   ||   |   |
+>|capacity-analysis                   |   |   |   |   |   |   |   |   ||   |   | + ||   |   |   ||   |   |
+>|price-consumption-analysis          |   |   |   |   |   |   |   |   ||   |   |   ||   | + |   ||   |   |
+>|pricing-consistency                 |   |   |   |   |   |   |   |   ||   |   |   ||   |   | + ||   |   |
 
 <br>
 
@@ -816,22 +828,22 @@ privacy policy.
 >
 >| Paper                                          | Operation             | Paradigm               |
 >|------------------------------------------------|-----------------------|------------------------|
->| 1. [Lomuscio et al.](#sla-runtime-monitoring)  | contracts-compliance  | Constraint programming |
->| 2. [Muller et al.](#salmonada)                 | sla-compliance        | Constraint programming |
+>| 1. [Lomuscio et al.](#sla-runtime-monitoring)  | contracts-compliance  | Constraint programming | -
+>| 2. [Muller et al.](#salmonada)                 | sla-compliance        | Constraint programming | -
 >| 3. [Zeni et al.](#GaiusT)                      | legal-requirements-detection | web semantic |
 >| 4. [Pande Joshi et](#a-sla)                    | metrics-detection | web semantic |
 >| 5. [De Marco et al. ](#slo-extractor)          | metrics-detection | Classic NLP |
 >| 6. [Harkous et al.](#polisis)                  | gdpr-compliance and privacy-question-anwsering | NLP |
 >| 7. [Lippi et al.](#claudette)                  | unfair-terms-detection | Classic NLP |
 >| 8. [Torre et al.](#AI-assisted)                | gdpr-compliance  | Classic NLP |
->| 9. [Garcia et al.](#billing_life_cycle)        | sla-compliance and sla-driven-billing | logical operators and rules-based |
+>| 9. [Garcia et al.](#billing_life_cycle)        | sla-compliance and sla-driven-billing | logical operators and rules-based |-
 >| 10. [F. Ruggeri et al.](#rationale)            | unfair-terms-detection and legal-rationale | Classic NLP |
 >| 11. [Amaral et al.](#gdpr-privacy)             | gdpr-compliance | Classic NLP |
 >| 12. [Ganapathy et al.](#rich_framework)        | metrics-detection, definitions-detection, obligations-rights-actor-detection, similar-terms-detection  | Classic NLP and web semantic  |
 >| 13. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis | Constraint programming |
 >| 14. [Molino et al.](#ican)                     | obligations-rights-actor-detection | NLP |
 >| 15. [A. García-Fernández et al.](#pricing4SaaS)| price-consumption-analysis | rule-based |
->| 16. [Fresno et al.](#pricing4APIs)             | pricing-consistency |  |
+>| 16. [Fresno et al.](#pricing4APIs)             | pricing-consistency | rule-based |
 
 
 
