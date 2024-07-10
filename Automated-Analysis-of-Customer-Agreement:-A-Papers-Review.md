@@ -798,9 +798,15 @@ privacy policy.
 
 <br>
 
+
 |             | NLP         | NLP         | NLP                || CP    | CP                    || Rule-Based   | Rule-Based || Web Semantic  |
 |-------------|------------|--------------|-------------------|-|-------|----------------------|-|------|-------|-|-----------------------|
 |             |[Lippi et al.](#claudette)|[Torre et al.](#AI-assisted)| [Amaral et al.](#gdpr-privacy)  | | [Lomuscio et al.](#sla-runtime-monitoring) | [Muller et al.](#salmonada)| | [Garcia et al.](#billing_life_cycle) | [A. García-Fernández et al.](#pricing4SaaS) | | [Ganapathy et al.](#rich_framework) |
 ||
 |gdpr-compliance|          | +            | +            ||       |         ||       |      ||          |
 |sla-compliance |          |              |              || +     | +       || +     |      ||          |
+
+
+
+
+
