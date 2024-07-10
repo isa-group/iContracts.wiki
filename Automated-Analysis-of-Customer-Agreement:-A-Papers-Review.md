@@ -118,54 +118,6 @@ SLA Violations at Runtime  \
 
 <br>
 
-> ### General <a name="slo-extractor"></a>
->
-> `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
-> `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
-> `Publication`: International Conference on Cloud Computing and Services Science (CLOSER) \
-> `Year`: 2016 \
-> `DOI/URL`:  https://www.scitepress.org/Link.aspx?doi=10.5220/0005873100590066
->
-> ### Summary
-> 
-> The paper investigates automating the extraction of information from Service Level Agreements (SLAs), vital for quality service management in cloud computing. Given the complexity and legal jargon in SLAs, the paper introduces a method using natural language processing and machine learning to parse and identify essential elements like service definitions, metrics, and penalties. The effectiveness of this method was tested on 36 SLA documents from companies such as Amazon and Microsoft, using five different classification algorithms. The research also delves into the lifecycle of an SLA, including its negotiation, co-signing, and execution phases, and examines the structure and content of these agreements. **Highlighting the potential of this technology -extraction of crucial information- to enhance automatic monitoring and management of cloud services**, the study suggests it could also assist in legal and forensic analyses. Initial findings show promise in accurately extracting vital information, with recommendations for future improvements to increase the method's robustness and accuracy.
->
->### Analyses
->
-> `Mentions Automated Analysis`: Talk about automated extraction of information  \
-> `Analysis Type`:  Static \
-> `Challenge`: (1) In-depth Analysis of CA
->
-> | Operation              | Atl. name  | Artifact| Activities | Role | Tool        | Paradigm             | Approach                |
-> |-------------------------|----------|---------|----------|---------|------------- |-----------------------|-------------------------|
-> |SLO-detector |  Sentences Classiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
-> |SLO-formula-detector |  Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
->
-> ### Approach
-> * Preprocessing the Agreement
-> * Sentences Classiﬁcation. Taxonomy of SLOs: 1. Deﬁnition, 2. Value and 3. Not deﬁnition
-> * Formulas Identiﬁcation. If Definition: Mathematical formula and Textual formula
->
-> #### Code
->
-> `Code Url`: n/a \
-> `Available`: No
-> 
-> #### Tools
-> 
-> `Name`: n/a \
-> `Url`: n/a \
-> `Available`: No
->
-> #### Datasets
-> 
-> `Name`: n/a \
-> `Url`: n/a \
-> `Available`: No
-
-<br>
-
-
 >### General<a name="GaiusT"></a>
 >
 > `Paper title`: GaiusT: supporting the extraction of rights and obligations for regulatory compliance \
@@ -259,6 +211,53 @@ SLA Violations at Runtime  \
 > 
 > `Name`:  \
 > `Url`: \
+> `Available`: No
+
+<br>
+
+> ### General <a name="slo-extractor"></a>
+>
+> `Paper title`:  Towards Automatic Service Level Agreements Information Extraction \
+> `Authors`: Lucia De Marco, Filomena Ferrucci, M-Tahar Kechadi, Gennaro Napoli1and Pasquale Salza \
+> `Publication`: International Conference on Cloud Computing and Services Science (CLOSER) \
+> `Year`: 2016 \
+> `DOI/URL`:  https://www.scitepress.org/Link.aspx?doi=10.5220/0005873100590066
+>
+> ### Summary
+> 
+> The paper investigates automating the extraction of information from Service Level Agreements (SLAs), vital for quality service management in cloud computing. Given the complexity and legal jargon in SLAs, the paper introduces a method using natural language processing and machine learning to parse and identify essential elements like service definitions, metrics, and penalties. The effectiveness of this method was tested on 36 SLA documents from companies such as Amazon and Microsoft, using five different classification algorithms. The research also delves into the lifecycle of an SLA, including its negotiation, co-signing, and execution phases, and examines the structure and content of these agreements. **Highlighting the potential of this technology -extraction of crucial information- to enhance automatic monitoring and management of cloud services**, the study suggests it could also assist in legal and forensic analyses. Initial findings show promise in accurately extracting vital information, with recommendations for future improvements to increase the method's robustness and accuracy.
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: Talk about automated extraction of information  \
+> `Analysis Type`:  Static \
+> `Challenge`: (1) In-depth Analysis of CA
+>
+> | Operation              | Atl. name  | Artifact| Activities | Role | Tool        | Paradigm             | Approach                |
+> |-------------------------|----------|---------|----------|---------|------------- |-----------------------|-------------------------|
+> |SLO-detector |  Sentences Classiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
+> |SLO-formula-detector |  Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
+>
+> ### Approach
+> * Preprocessing the Agreement
+> * Sentences Classiﬁcation. Taxonomy of SLOs: 1. Deﬁnition, 2. Value and 3. Not deﬁnition
+> * Formulas Identiﬁcation. If Definition: Mathematical formula and Textual formula
+>
+> #### Code
+>
+> `Code Url`: n/a \
+> `Available`: No
+> 
+> #### Tools
+> 
+> `Name`: n/a \
+> `Url`: n/a \
+> `Available`: No
+>
+> #### Datasets
+> 
+> `Name`: n/a \
+> `Url`: n/a \
 > `Available`: No
 
 <br>
