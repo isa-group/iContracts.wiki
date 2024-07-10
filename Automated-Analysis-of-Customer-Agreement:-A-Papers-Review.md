@@ -756,21 +756,24 @@ privacy policy.
 >
 > `Paper title`: Pricing4APIs: A rigorous model for RESTful API pricings  \
 > `Authors`: Rafael Fresno-Aranda, Pablo Fernandez, Antonio Gamez-Diaz, Amador Duran, Antonio Ruiz-Cortes \
-> `Publication`:  \
-> `Year`:  \
-> `DOI/URL`: 
+> `Publication`: Computer Standards & Interfaces \
+> `Year`: 2024 \
+> `DOI/URL`: https://doi.org/10.1016/j.csi.2024.103878
 >
 > ### Summary
 > 
+>
+>
+>
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`:   \
-> `Challenge`: 
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`:  static  \
+> `Challenge`: (1) In-depth Analysis of CA
 >
-> | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
-> |----------|----------|---------|------------|------|----|---------|---------|
-> | |  |  |  | | | | |
+> | Operation| Atl. name | Artifact | Activities | Role |Tool| Paradigm| Approach|
+> |----------|-----------|----------|------------|------|----|---------|---------|
+> | |  | pricing | creation/assessment | both | sla4oai-analyzer |  | |
 >
 > ### Approach
 > * 
