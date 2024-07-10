@@ -242,7 +242,7 @@ SLA Violations at Runtime  \
 >
 > | Operation              | Atl. name  | Artifact| Activities | Role | Tool        | Paradigm             | Approach                |
 > |-------------------------|----------|---------|----------|---------|------------- |-----------------------|-------------------------|
-> | SLO-detection |  Sentences Classiﬁcation, Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
+> | metrics-detection |  Sentences Classiﬁcation, Formulas Identiﬁcation | SLA | creation/assessment | both | unnamed | NLP | GATE, SVM|
 >
 > ### Approach
 > * Preprocessing the Agreement
@@ -820,7 +820,7 @@ privacy policy.
 >| 2. [Muller et al.](#salmonada)                 | sla-compliance        | Constraint programming |
 >| 3. [Zeni et al.](#GaiusT)                      | legal-requirements-detection | web semantic |
 >| 4. [Pande Joshi et](#a-sla)                    | metrics-detection | web semantic |
->| 5. [De Marco et al. ](#slo-extractor)          | SLO-detection | Classic NLP |
+>| 5. [De Marco et al. ](#slo-extractor)          | metrics-detection | Classic NLP |
 >| 6. [Harkous et al.](#polisis)                  | gdpr-compliance and privacy-question-anwsering | NLP |
 >| 7. [Lippi et al.](#claudette)                  | unfair-terms-detection | Classic NLP |
 >| 8. [Torre et al.](#AI-assisted)                | gdpr-compliance  | Classic NLP |
