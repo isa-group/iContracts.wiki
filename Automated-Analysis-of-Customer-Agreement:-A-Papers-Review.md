@@ -32,14 +32,14 @@
 
 >>### General<a name="dynamic-compliance"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Compliance Flow – Managing the compliance of dynamic and complex processes \
+> `Authors`: Paul W.H. Chung, Larry Y.C. Cheung, Colin H.C. Machin \
+> `Publication`: Knowledge-Based Systems \
+> `Year`: 2008 \
+> `DOI/URL`: https://doi.org/10.1016/j.knosys.2007.11.002
 >
 > ### Summary
-> 
+> This article discusses Compliance Flow, which is designed to manage compliance during the development of dynamic and complex processes. This is especially important in fields such as safety and quality assurance, where compliance with standards such as IEC61508 and ISO9001 is crucial. The system uses a model that incorporates the structure of these standards into a workflow management system, **enabling automated compliance checks during the specification and execution phases** of a project. Key features of the system include process-based reasoning to identify compliance errors, the use of ontologies to define a consistent vocabulary and **automatic compliance checking mechanisms during runtime**. Several compliance checks are introduced, such as correctness, completeness, capability and recommendation checks, which help to identify non-compliance issues and prevent the execution of non-compliant tasks. The paper illustrates these concepts through a case study on the development of a light protection system, which shows how Compliance Flow can highlight deviations from IEC61508 and help maintain compliance throughout the project lifecycle.
 > 
 >
 >### Analyses
@@ -50,26 +50,32 @@
 >
 > | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
-> |  |  | | | |  |  | |
+> | regulation-compliance | compliance checks | - | all | provider | Compliance Flow | Semantic Web | ontologies |
+> | runtime-regulation-compliance | compliance checks | - | all | provider | Compliance Flow | Semantic Web | ontologies |
 > 
 > ### Approach
+> * Regulatory modelling
+><img width="631" alt="Screenshot 2024-07-11 at 22 17 51" src="https://github.com/user-attachments/assets/755c7c4e-a40f-49a2-8bcf-9b29b110df83">
+>
+> * Checking compliance during execution
+> <img width="806" alt="Screenshot 2024-07-11 at 22 18 37" src="https://github.com/user-attachments/assets/c31ecd31-c00f-4669-bbf0-b17c60cfa7ba">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: algorithms on paper
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
