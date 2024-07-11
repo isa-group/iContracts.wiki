@@ -966,22 +966,22 @@ privacy policy.
 >| 1. [P.W.H. Chung et al.](#dynamic-compliance)  | runtime-regulation-compliance       |                        | dynamic  |    -    |
 >| 2. [Lomuscio et al.](#sla-runtime-monitoring)  | agreement-compliance                | Constraint programming | dynamic  | Terms and SLA |
 >| 3. [Panesar-Walawege et al.](#compliance-standards)  | runtime-regulation-compliance |                        | dynamic  |     -   |
->| 4. [Muller et al.](#salmonada)                 | agreement-compliance                | Constraint programming | dynamic  | SLA |
->| 5. [Zeni et al.](#GaiusT)                      | information-extraction              | Semantic Web           | static   |  |
->| 6. [Pande Joshi et](#a-sla)                    | information-extraction              | Semantic Web           | static   ||
->| 7. [De Marco et al. ](#slo-extractor)          | information-extraction              | Classic NLP            | static   ||
->| 8. [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | static   ||
->| 9. [Lippi et al.](#claudette)                  | information-extraction              | Classic NLP            | static   ||
->| 10. [Torre et al.](#AI-assisted)               | regulation-compliance               | Classic NLP            | static   ||
->| 11. [Garcia et al.](#billing_life_cycle)       | agreement-compliance and agreement-driven-billing | logical operators and rules-based | dynamic ||
->| 12. [Amaral et al.](#gdpr-privacy)             | regulation-compliance               | Classic NLP            | static   ||
->| 13. [F. Ruggeri et al.](#rationale)            | information-extraction and legal-rationale | Classic NLP     | static   ||
->| 14. [Ganapathy et al.](#rich_framework)        | information-extraction              | Classic NLP and web semantic  | static ||
->| 15. [Bo Li et al.](#pricing-operation)         | | |||
->| 16. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | static   ||
->| 17. [Molino et al.](#ican)                     | information-extraction              | NLP                    | static   ||
->| 18. [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | rule-based             | dynamic  ||
->| 19. [Fresno et al.](#pricing4APIs)             | consistency-analysis                | rule-based             | static   ||
+>| 4. [Muller et al.](#salmonada)                 | agreement-compliance                | Constraint programming | dynamic  | SLA     |
+>| 5. [Zeni et al.](#GaiusT)                      | information-extraction              | Semantic Web           | static   | Terms   |
+>| 6. [Pande Joshi et](#a-sla)                    | information-extraction              | Semantic Web           | static   | SLA     |
+>| 7. [De Marco et al. ](#slo-extractor)          | information-extraction              | Classic NLP            | static   | SLA     |
+>| 8. [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | static   | Terms   |
+>| 9. [Lippi et al.](#claudette)                  | information-extraction              | Classic NLP            | static   | Terms   |
+>| 10. [Torre et al.](#AI-assisted)               | regulation-compliance               | Classic NLP            | static   | Terms   |
+>| 11. [Garcia et al.](#billing_life_cycle)       | agreement-compliance and agreement-driven-billing | logical operators and rules-based | dynamic | SLA and Pricing |
+>| 12. [Amaral et al.](#gdpr-privacy)             | regulation-compliance               | Classic NLP            | static   | Terms   |
+>| 13. [F. Ruggeri et al.](#rationale)            | information-extraction and legal-rationale | Classic NLP     | static   | Terms   |
+>| 14. [Ganapathy et al.](#rich_framework)        | information-extraction              | Classic NLP and web semantic | static | SLA |
+>| 15. [Bo Li et al.](#pricing-operation)         | | || Pricing |
+>| 16. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | static   | Pricing  |  
+>| 17. [Molino et al.](#ican)                     | information-extraction              | NLP                    | static   | SLA     |
+>| 18. [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | rule-based             | dynamic  | Pricing |
+>| 19. [Fresno et al.](#pricing4APIs)             | consistency-analysis                | rule-based             | static   | Pricing |
 
 
 
