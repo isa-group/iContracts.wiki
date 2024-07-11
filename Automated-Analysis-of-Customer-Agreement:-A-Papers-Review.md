@@ -1,5 +1,5 @@
 >## Contents
->  1. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
+>  1. [P.W.H. Chung et al. 2008 KBS](#dynamic-compliance)
 >  2. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
 >  3. [Panesar-Walawege et al. 2013  Inform Software Tech](#compliance-standards)
 >  4. [Muller et al. 2014 TSC](#salmonada)
@@ -18,7 +18,6 @@
 >  17. [Molino et al. 2024 ICSOC](#ican)
 >  18. [A. García-Fernández et al. ICWE](#pricing4SaaS)
 >  19. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
->
 
 <br>
 
@@ -30,6 +29,51 @@
 
 > ## Summary of papers analysed
 >
+
+>>### General<a name="dynamic-compliance"></a>
+>
+> `Paper title`: \
+> `Authors`: \
+> `Publication`:  \
+> `Year`: \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`: Dynamic  \
+> `Challenge`: (3) Monitoring and enforcement of CA.
+>
+> | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> |  |  | | | |  |  | |
+> 
+> ### Approach
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`: 
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+
+<br>
+
 >>### General<a name="sla-runtime-monitoring"></a>
 >
 > `Paper title`: Runtime monitoring of contract regulated web services \
@@ -74,6 +118,52 @@
 >
 
 <br>
+
+
+>>### General<a name="compliance-standards"></a>
+>
+> `Paper title`: \
+> `Authors`: \
+> `Publication`:  \
+> `Year`: \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`: Dynamic  \
+> `Challenge`: (3) Monitoring and enforcement of CA.
+>
+> | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> |  |  | | | |  |  | |
+> 
+> ### Approach
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`: 
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+
+<br>
+
 
 >### General<a name="salmonada"></a>
 >
@@ -567,6 +657,51 @@ privacy policy.
 > `Name`: ToS 100 \
 > `Url`: https://github.com/federicoruggeri/Memnet_ToS \
 > `Available`: Yes
+
+<br>
+
+
+>>### General<a name="pricing-operation"></a>
+>
+> `Paper title`: \
+> `Authors`: \
+> `Publication`:  \
+> `Year`: \
+> `DOI/URL`: 
+>
+> ### Summary
+> 
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Analysis Type`: Dynamic  \
+> `Challenge`: (3) Monitoring and enforcement of CA.
+>
+> | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> |  |  | | | |  |  | |
+> 
+> ### Approach
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`: 
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
 
 <br>
 
