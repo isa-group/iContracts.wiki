@@ -1,20 +1,23 @@
 >## Contents
 >  1. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
->  2. [Muller et al. 2014 TSC](#salmonada)
->  3. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
->  4. [Pande Joshi et al. 2015 IC2E](#a-sla)
->  5. [De Marco et al. 2016 CLOSER](#slo-extractor)
->  6. [Harkous et al. 2018 USENIX](#polisis)
->  7. [Lippi et al. 2019 ICAIL](#claudette)
->  8. [Torre et al. 2020 RE](#AI-assisted)
->  9. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
->  10. [F. Ruggeri et al. 2021 ICAIL](#rationale)
->  11. [Amaral et al. 2022 IEEE TSE](#gdpr-privacy) 
->  12. [Ganapathy et al. 2023 TSC](#rich_framework)
->  13. [Fresno et al. 2023 GECON](#semi-automated-capacity)
->  14. [Molino et al. 2024 ICSOC](#ican)
->  15. [A. García-Fernández et al. ICWE](#pricing4SaaS)
->  16. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
+>  2. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
+>  3. [Panesar-Walawege et al. 2013  Inform Software Tech](#compliance-standards)
+>  4. [Muller et al. 2014 TSC](#salmonada)
+>  5. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
+>  6. [Pande Joshi et al. 2015 IC2E](#a-sla)
+>  7. [De Marco et al. 2016 CLOSER](#slo-extractor)
+>  8. [Harkous et al. 2018 USENIX](#polisis)
+>  9. [Lippi et al. 2019 ICAIL](#claudette)
+>  10. [Torre et al. 2020 RE](#AI-assisted)
+>  11. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
+>  12. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
+>  13. [F. Ruggeri et al. 2022 ICAIL](#rationale)
+>  14. [Bo Li et al. 2022 POMS](#pricing-operation)
+>  15. [Ganapathy et al. 2023 TSC](#rich_framework)
+>  16. [Fresno et al. 2023 GECON](#semi-automated-capacity)
+>  17. [Molino et al. 2024 ICSOC](#ican)
+>  18. [A. García-Fernández et al. ICWE](#pricing4SaaS)
+>  19. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
 >
 
 <br>
@@ -468,61 +471,10 @@ In particular, they use the metrics and SLO definitions of the SLA and monitor w
 
 <br>
 
->### General<a name="rationale"></a>
->
-> `Paper title`: Detecting and explaining unfairness in consumer contracts
-through memory networks  \
-> `Authors`: Federico Ruggeri, Francesca Lagioia, Marco Lippi y Paolo Torroni \
-> `Publication`: Artifcial Intelligence and Law \
-> `Year`: 2022 \
-> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-021-09288-2
->
-> ### Summary
-> In this study, Ruggeri et. all tackle the issue of identifying unfairness in consumer contracts using memory-augmented neural networks (MANNs). They emphasize the shortcomings of current data-driven AI methods, particularly their lack of explainability, and propose utilizing legal rationales to improve both the accuracy of classifications and the comprehensibility of AI results. The research shows that incorporating rationales into MANNs offers meaningful, natural language explanations for potentially unfair clauses in terms of service (ToS) documents. By training their model on a substantial dataset of annotated ToS, the authors achieved notable enhancements over conventional methods. This strategy not only helps legal experts and consumers grasp AI decisions but also indicates a wider potential for automated legal text analysis.
->
-> ### Analyses
->
-> `Mentions Automated Analysis`: Yes \
-> `Analysis Type`: Static \
-> `Challenge`: (1) In Depth Analysis of CA
->
-> | Operation | Alt. name | Artifact | Activities | Role | Tool | Paradigm | Approach |
-> |-----------|-----------|----------|------------|------|------|---------|--------|
-> | unfair-terms-detection | Unfair clause detection | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
-> | legal-rationale | Legal rationale | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
->
-> ### Approach
->
-> * This work is from the same authors of CLAUDETTE. It uses a similar framework. The dataset (ToS 100) is an extension of CLAUDETTE's origianl ToS 50 dataset.
-> * Builds a list of legal rationales with the aid of field experts.
-> * Use a MANN neural network that has the rationales encoded (memmory). It allows the model to get better results in terms of accuracy and recall, as well as to find the legal rationale that best suits the given sentence to be classified.
->
-> ### Code
->
-> `Code Url`: https://github.com/federicoruggeri/Memnet_ToS \
-> `Available`: Yes
->
-> ### Tools
->
-> `Name`: CLAUDETTE \
-> `Url`: http://claudette.eui.eu/demo/ \
-> `Available`: Yes
->
-> ### Datasets
->
-> `Name`: ToS 100 \
-> `Url`: https://github.com/federicoruggeri/Memnet_ToS \
-> `Available`: Yes
-
-<br>
-
-
 >### General<a name="gdpr-privacy"></a>
 >
-> `Paper title`: AI-enabled Automation for Completeness
-Checking of Privacy Policies \
-> `Authors`: Orlando Amaral, Sallam Abualhaija, Damiano Torre,
-Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
+> `Paper title`: AI-enabled Automation for Completeness Checking of Privacy Policies \
+> `Authors`: Orlando Amaral, Sallam Abualhaija, Damiano Torre, Mehrdad Sabetzadeh, and Lionel C. Briand, Fellow \
 > `Publication`:  TSE \
 > `Year`: 2021 \
 > `DOI/URL`: 10.1109/TSE.2021.3124332
@@ -570,6 +522,54 @@ privacy policy.
 > `Available`: Partially
 
 <br>
+
+>### General<a name="rationale"></a>
+>
+> `Paper title`: Detecting and explaining unfairness in consumer contracts through memory networks  \
+> `Authors`: Federico Ruggeri, Francesca Lagioia, Marco Lippi y Paolo Torroni \
+> `Publication`: Artifcial Intelligence and Law \
+> `Year`: 2022 \
+> `DOI/URL`: https://link.springer.com/article/10.1007/s10506-021-09288-2
+>
+> ### Summary
+> In this study, Ruggeri et. all tackle the issue of identifying unfairness in consumer contracts using memory-augmented neural networks (MANNs). They emphasize the shortcomings of current data-driven AI methods, particularly their lack of explainability, and propose utilizing legal rationales to improve both the accuracy of classifications and the comprehensibility of AI results. The research shows that incorporating rationales into MANNs offers meaningful, natural language explanations for potentially unfair clauses in terms of service (ToS) documents. By training their model on a substantial dataset of annotated ToS, the authors achieved notable enhancements over conventional methods. This strategy not only helps legal experts and consumers grasp AI decisions but also indicates a wider potential for automated legal text analysis.
+>
+> ### Analyses
+>
+> `Mentions Automated Analysis`: Yes \
+> `Analysis Type`: Static \
+> `Challenge`: (1) In Depth Analysis of CA
+>
+> | Operation | Alt. name | Artifact | Activities | Role | Tool | Paradigm | Approach |
+> |-----------|-----------|----------|------------|------|------|---------|--------|
+> | unfair-terms-detection | Unfair clause detection | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
+> | legal-rationale | Legal rationale | ToS         | Creation, Assessment           | Consumer     | CLAUDETTE     | NLP                  | MANN         |
+>
+> ### Approach
+>
+> * This work is from the same authors of CLAUDETTE. It uses a similar framework. The dataset (ToS 100) is an extension of CLAUDETTE's origianl ToS 50 dataset.
+> * Builds a list of legal rationales with the aid of field experts.
+> * Use a MANN neural network that has the rationales encoded (memmory). It allows the model to get better results in terms of accuracy and recall, as well as to find the legal rationale that best suits the given sentence to be classified.
+>
+> ### Code
+>
+> `Code Url`: https://github.com/federicoruggeri/Memnet_ToS \
+> `Available`: Yes
+>
+> ### Tools
+>
+> `Name`: CLAUDETTE \
+> `Url`: http://claudette.eui.eu/demo/ \
+> `Available`: Yes
+>
+> ### Datasets
+>
+> `Name`: ToS 100 \
+> `Url`: https://github.com/federicoruggeri/Memnet_ToS \
+> `Available`: Yes
+
+<br>
+
 
 >### General<a name="rich_framework"></a>
 >
