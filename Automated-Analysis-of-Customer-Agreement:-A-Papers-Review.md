@@ -44,7 +44,7 @@
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
+> `Mentions Automated Analysis`: Not exactly, they are talking about automated compliance checks \
 > `Analysis Type`: Dynamic  \
 > `Challenge`: (3) Monitoring and enforcement of CA.
 >
@@ -128,44 +128,48 @@
 
 >>### General<a name="compliance-standards"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Supporting the verification of compliance to safety standards via model-driven engineering: Approach, tool-support and empirical validation \
+> `Authors`: Rajwinder Kaur Panesar-Walawege, Mehrdad Sabetzadeh, Lionel Briand \
+> `Publication`: Information and Software Technology \
+> `Year`: 2012 \
+> `DOI/URL`: https://doi.org/10.1016/j.infsof.2012.11.009
 >
 > ### Summary
 > 
-> 
+> In the paper, the authors present a model-driven engineering approach designed to support the verification of compliance with safety standards, essential for certifying safety-critical systems. The approach utilises a detailed conceptual model derived from the safety standard to systematically organize and guide the creation of necessary certification evidence. By transforming the conceptual model into a UML profile, the method provides a structured means to map and align system development artefacts with standard requirements, ensuring thorough documentation and traceability. This UML profile is enhanced with constraints that actively guide developers, helping them to generate, collect, and manage all required evidence effectively.
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
+> `Mentions Automated Analysis`: Not exactly, they talk about automatically checking the constraints \
 > `Analysis Type`: Dynamic  \
 > `Challenge`: (3) Monitoring and enforcement of CA.
 >
-> | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
+> | Operation  | Atl. name | Artefact| Activities | Role |  Tool | Paradigm  | Approach  |
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
-> |  |  | | | |  |  | |
+> | runtime-regulation-compliance |  support the verification of compliance with safety standards | - | execution | provider |  | Model Driven Engineering (MDE) | |
 > 
 > ### Approach
+> * Conceptual Modeling of Standards
+> * Transformation into a UML Profile
+> * Guided Compliance with Constraints
+><img width="806" alt="Screenshot 2024-07-11 at 22 30 38" src="https://github.com/user-attachments/assets/2aeff303-eec1-438b-9373-68a9a7c0e65b">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
@@ -969,9 +973,9 @@ privacy policy.
 >
 >| Paper                                          | Operation                           | Paradigm               | Analysis | Artefact| 
 >|------------------------------------------------|-------------------------------------|------------------------|----------|---------|
->| 1. [P.W.H. Chung et al.](#dynamic-compliance)  | runtime-regulation-compliance       |                        | Dynamic  |    -    |
+>| 1. [P.W.H. Chung et al.](#dynamic-compliance)  | runtime-regulation-compliance       | Semantic Web           | Dynamic  |    -    |
 >| 2. [Lomuscio et al.](#sla-runtime-monitoring)  | agreement-compliance                | Constraint programming | Dynamic  |Terms and SLA|
->| 3. [Panesar-Walawege et al.](#compliance-standards)  | runtime-regulation-compliance |                        | Dynamic  |     -   |
+>| 3. [Panesar-Walawege et al.](#compliance-standards)  | runtime-regulation-compliance | Model Driven Engineering | Dynamic  |     -   |
 >| 4. [Muller et al.](#salmonada)                 | agreement-compliance                | Constraint programming | Dynamic  | SLA     |
 >| 5. [Zeni et al.](#GaiusT)                      | information-extraction              | Semantic Web           | Static   | Terms   |
 >| 6. [Pande Joshi et](#a-sla)                    | information-extraction              | Semantic Web           | Static   | SLA     |
