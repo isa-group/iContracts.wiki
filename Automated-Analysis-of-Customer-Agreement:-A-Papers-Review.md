@@ -992,7 +992,7 @@ privacy policy.
 >| 12. [Amaral et al.](#gdpr-privacy)             | regulation-compliance               | Classic NLP            | Static   | Terms   |
 >| 13. [F. Ruggeri et al.](#rationale)            | information-extraction and legal-rationale | Classic NLP     | Static   | Terms   |
 >| 14. [Ganapathy et al.](#rich_framework)        | information-extraction              | Classic NLP and Semantic Web | Static | SLA |
->| 15. [Bo Li et al.](#pricing-operation)         | dynamic-pricing, capacity-analysis, agreement-compliance, runtime-regulation-compliance | || Pricing |
+>| 15. [Bo Li et al.](#pricing-operation)         | dynamic-pricing, capacity-analysis, agreement-compliance, runtime-regulation-compliance | | Dynamic | Pricing |
 >| 16. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | Static   | Pricing  |  
 >| 17. [Molino et al.](#ican)                     | information-extraction              | NLP                    | Static   | SLA     |
 >| 18. [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | Rule-based             | Dynamic  | Pricing |
