@@ -673,27 +673,32 @@ privacy policy.
 
 >>### General<a name="pricing-operation"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Managing Software-as-a-Service: Pricing and operations \
+> `Authors`: Bo Li ans Subodha Kumar \
+> `Publication`: Production and Operations Management \
+> `Year`: 2022 \
+> `DOI/URL`: https://doi.org/10.1111/poms.13729
 >
 > ### Summary
 > 
-> 
+> This paper explores the significant growth and emerging challenges in the Software-as-a-Service (SaaS) sector, emphasising the need to align academic research with industry practices. It examines the expansion of SaaS applications and the new issues arising from evolving cloud business models. The authors review literature from 2011 to 2021 to propose a research framework that addresses key SaaS themes, including business models, operations, and pricing strategies. They also highlight the unique aspects of SaaS, such as internet delivery and multi-tenancy, which introduce specific business opportunities and security concerns. Various research methods like queuing theory, econometrics, and mixed methods are discussed, aiming to guide and enrich future SaaS research.
 >
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Analysis Type`: Dynamic  \
+> `Mentions Automated Analysis`: No \
+> `Analysis Type`: Dynamic \
 > `Challenge`: (3) Monitoring and enforcement of CA.
 >
 > | Operation  | Atl. name | Artifact| Activities | Role |  Tool | Paradigm  | Approach  |
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
-> |  |  | | | |  |  | |
+> | dynamic-pricing |  | pricing| execution | both | - | - | - |
+> | capacity-analysis |  | pricing| execution | both | - | - | - |
+> | agreement-compliance | QoS | ca| execution | both | - | - | - |
+> | runtime-regulation-compliance | Competition and privacy for apps | ca| execution | both | - | - | - |
 > 
 > ### Approach
+>
+><img width="402" alt="Screenshot 2024-07-12 at 08 25 58" src="https://github.com/user-attachments/assets/0af0c34c-283b-4d64-93e9-fa8522275e4b">
 >
 > #### Code
 >
@@ -983,11 +988,11 @@ privacy policy.
 >| 8. [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | Static   | Terms   |
 >| 9. [Lippi et al.](#claudette)                  | information-extraction              | Classic NLP            | Static   | Terms   |
 >| 10. [Torre et al.](#AI-assisted)               | regulation-compliance               | Classic NLP            | Static   | Terms   |
->| 11. [Garcia et al.](#billing_life_cycle)       | agreement-compliance and agreement-driven-billing | logical operators and rules-based | Dynamic | SLA and Pricing |
+>| 11. [Garcia et al.](#billing_life_cycle)       | agreement-compliance and dynamic-pricing | logical operators and rules-based | Dynamic | SLA and Pricing |
 >| 12. [Amaral et al.](#gdpr-privacy)             | regulation-compliance               | Classic NLP            | Static   | Terms   |
 >| 13. [F. Ruggeri et al.](#rationale)            | information-extraction and legal-rationale | Classic NLP     | Static   | Terms   |
 >| 14. [Ganapathy et al.](#rich_framework)        | information-extraction              | Classic NLP and Semantic Web | Static | SLA |
->| 15. [Bo Li et al.](#pricing-operation)         | | || Pricing |
+>| 15. [Bo Li et al.](#pricing-operation)         | dynamic-pricing, capacity-analysis, agreement-compliance, runtime-regulation-compliance | || Pricing |
 >| 16. [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | Static   | Pricing  |  
 >| 17. [Molino et al.](#ican)                     | information-extraction              | NLP                    | Static   | SLA     |
 >| 18. [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | Rule-based             | Dynamic  | Pricing |
