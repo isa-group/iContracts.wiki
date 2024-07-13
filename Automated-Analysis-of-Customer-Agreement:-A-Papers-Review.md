@@ -1028,7 +1028,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="6">regulation-compliance</td>
+      <td rowspan="7">regulation-compliance</td>
       <td rowspan="3">privacy-policies-gdpr-compliance</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
@@ -1066,6 +1066,13 @@ privacy policy.
       <td>Classic NLP</td>
       <td>Static</td>
       <td>Terms</td>
+    </tr>
+    <tr>
+      <td>runtime-regulation-compliance</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
+      <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
       <td rowspan="9">text-mining</td>
@@ -1128,7 +1135,14 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="8">Others operations</td>
+      <td rowspan="7">Others operations</td>
+      <td>privacy-question-answering</td>
+      <td><a href="#polisis">Harkous et al.</a></td>
+      <td>NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
       <td>sla-driven-billing</td>
       <td><a href="#billing_life_cycle">Garcia et al.</a></td>
       <td>logical operators and rules-based</td>
@@ -1143,11 +1157,11 @@ privacy policy.
       <td>Pricing</td>
     </tr>
     <tr>
-      <td>capacity-monitoring</td>
-      <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td>No Proposal</td>
-      <td>Dynamic</td>
-      <td>Term, Pricing and SLA</td>
+      <td>consistency-analysis</td>
+      <td><a href="#pricing4APIs">Fresno et al.</a></td>
+      <td>Rule-based</td>
+      <td>Static</td>
+      <td>Pricing</td>
     </tr>
     <tr>
       <td>lama-capacity-analysis</td>
@@ -1157,32 +1171,18 @@ privacy policy.
       <td>Pricing</td>
     </tr>
     <tr>
-      <td>consumption-analysis</td>
-      <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
-      <td>Rule-based</td>
-      <td>Dynamic</td>
-      <td>Pricing</td>
-    </tr>
-    <tr>
-      <td>consistency-analysis</td>
-      <td><a href="#pricing4APIs">Fresno et al.</a></td>
-      <td>Rule-based</td>
-      <td>Static</td>
-      <td>Pricing</td>
-    </tr>
-    <tr>
-      <td>runtime-regulation-compliance</td>
+      <td>capacity-monitoring</td>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
       <td>No Proposal</td>
       <td>Dynamic</td>
       <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
-      <td>privacy-question-answering</td>
-      <td><a href="#polisis">Harkous et al.</a></td>
-      <td>NLP</td>
-      <td>Static</td>
-      <td>Terms</td>
+      <td>consumption-analysis</td>
+      <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
+      <td>Rule-based</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
     </tr>
   </tbody>
 </table>
