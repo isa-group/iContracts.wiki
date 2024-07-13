@@ -1142,13 +1142,14 @@ privacy policy.
       <td>Pricing</td>
     </tr>
     <tr>
-      <td rowspan="2">capacity-analysis</td>
+      <td>capacity-monitoring</td>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
       <td>No Proposal</td>
       <td>Dynamic</td>
       <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
+      <td>lama-capacity-analysis</td>
       <td><a href="#semi-automated-capacity">Fresno et al.</a></td>
       <td>Constraint programming</td>
       <td>Static</td>
