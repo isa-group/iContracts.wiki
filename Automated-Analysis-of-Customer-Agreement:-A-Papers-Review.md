@@ -978,8 +978,8 @@ privacy policy.
 >
 >
 >| General              | Operation     | Papers    |  Paradigm |  Analysis | Artefact|
->|----------------------|-----------|-----------|-----------|---------|
->| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | <p>[Lomuscio et al.](#sla-runtime-monitoring)<p><br><p><p>| Constraint programming | Dynamic  | CA |
+>|----------------------|---------------|-----------|-----------|-----------|---------|
+>| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | | Constraint programming | Dynamic  | CA |
 
 
 
