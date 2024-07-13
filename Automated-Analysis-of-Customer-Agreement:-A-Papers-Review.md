@@ -1029,7 +1029,7 @@ privacy policy.
     </tr>
     <tr>
       <td rowspan="6">regulation-compliance</td>
-      <td rowspan="3">gdpr-compliance</td>
+      <td rowspan="3">privacy-policies-gdpr-compliance</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
       <td>Static</td>
@@ -1048,7 +1048,7 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td rowspan="2">uctd-compliance</td>
+      <td rowspan="2">tos-uctd-compliance</td>
       <td><a href="#claudette">Lippi et al.</a></td>
       <td>Classic NLP</td>
       <td>Static</td>
@@ -1061,7 +1061,7 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td rowspan="1">uctd-compliance-rationale</td>
+      <td rowspan="1">tos-uctd-compliance-rationale</td>
       <td><a href="#rationale">F. Ruggeri et al.</a></td>
       <td>Classic NLP</td>
       <td>Static</td>
