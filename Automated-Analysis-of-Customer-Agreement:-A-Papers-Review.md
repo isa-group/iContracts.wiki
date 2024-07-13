@@ -983,7 +983,7 @@ privacy policy.
 >| [Zeni et al.](#GaiusT)                      | obligations-rigths-detection        | Semantic Web           | Static   | Terms   |
 >| [Pande Joshi et](#a-sla)                    | sli-detection                       | Semantic Web           | Static   | SLA     |
 >| [De Marco et al. ](#slo-extractor)          | sli-detection, slo-detection        | Classic NLP            | Static   | SLA     |
->| [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | Static   | Terms   |
+>| [Harkous et al.](#polisis)                  | gdpr-compliance and legal-question-answering | NLP     | Static   | Terms   |
 >| [Lippi et al.](#claudette)                  | unfair-terms-directive-compliance (93/13/EEC-compliance)| Classic NLP            | Static   | Terms   |
 >| [Torre et al.](#AI-assisted)               | gdpr-compliance               | Classic NLP            | Static   | Terms   |
 >| [Garcia et al.](#billing_life_cycle)       | sla-compliance and dynamic-pricing | logical operators and rules-based | Dynamic | SLA and Pricing |
