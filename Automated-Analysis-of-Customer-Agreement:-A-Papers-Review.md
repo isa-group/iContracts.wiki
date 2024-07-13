@@ -979,7 +979,8 @@ privacy policy.
 >
 >| General              | Operation     | Papers    |  Paradigm |  Analysis | Artefact|
 >|----------------------|---------------|-----------|-----------|-----------|---------|
->| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | | Constraint programming | Dynamic  | CA |
+>| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | <p>[Lomuscio et al.](#sla-runtime-monitoring)<p>[Lomuscio et al.](#sla-runtime-monitoring)<p><p>[Muller et al.](#salmonada)<p><p>[Garcia et al.](#billing_life_cycle)<p> | Constraint programming | Dynamic  | CA |
+>
 
 
 
