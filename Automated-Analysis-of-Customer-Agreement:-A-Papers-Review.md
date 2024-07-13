@@ -982,7 +982,7 @@ privacy policy.
 >| [Muller et al.](#salmonada)                 | sla-compliance                      | Constraint programming | Dynamic  | SLA     |
 >| [Zeni et al.](#GaiusT)                      | obligations-rigths-detection        | Semantic Web           | Static   | Terms   |
 >| [Pande Joshi et](#a-sla)                    | sli-detection                       | Semantic Web           | Static   | SLA     |
->| [De Marco et al. ](#slo-extractor)          | information-extraction              | Classic NLP            | Static   | SLA     |
+>| [De Marco et al. ](#slo-extractor)          | sli-detection, slo-detection        | Classic NLP            | Static   | SLA     |
 >| [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | Static   | Terms   |
 >| [Lippi et al.](#claudette)                  | information-extraction              | Classic NLP            | Static   | Terms   |
 >| [Torre et al.](#AI-assisted)               | regulation-compliance               | Classic NLP            | Static   | Terms   |
