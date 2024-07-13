@@ -1176,7 +1176,7 @@ privacy policy.
       <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
-      <td>legal-question-answering</td>
+      <td>privacy-question-answering</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
       <td>Static</td>
