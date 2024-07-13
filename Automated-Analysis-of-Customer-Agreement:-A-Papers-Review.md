@@ -992,23 +992,21 @@ privacy policy.
   </tr>
   <tr>
     <td>agreement-compliance</td>
-    <td><p>terms-compliance</p></td>
-    <td rowspan="2">
+    <td>
+      <p>terms-compliance</p>
+      <p>sla-compliance</p>
+    </td>
+    <td>
       <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
       <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
       <p><a href="#salmonada">Muller et al.</a></p>
       <p><a href="#billing_life_cycle">Garcia et al.</a></p>
     </td>
-    <td rowspan="2">Constraint programming</td>
-    <td rowspan="2">Dynamic</td>
-    <td rowspan="2">CA</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><p>sla-compliance</p></td>
+    <td>Constraint programming</td>
+    <td>Dynamic</td>
+    <td>CA</td>
   </tr>
 </table>
-
 
 
 
