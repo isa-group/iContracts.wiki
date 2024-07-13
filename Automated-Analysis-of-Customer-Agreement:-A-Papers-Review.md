@@ -981,6 +981,33 @@ privacy policy.
 >|----------------------|---------------|-----------|-----------|-----------|---------|
 >| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | <p>[Lomuscio et al.](#sla-runtime-monitoring)<p>[Lomuscio et al.](#sla-runtime-monitoring)<p><p>[Muller et al.](#salmonada)<p><p>[Garcia et al.](#billing_life_cycle)<p> | Constraint programming | Dynamic  | CA |
 >
+<table>
+  <tr>
+    <th>General</th>
+    <th>Operation</th>
+    <th>Papers</th>
+    <th>Paradigm</th>
+    <th>Analysis</th>
+    <th>Artefact</th>
+  </tr>
+  <tr>
+    <td>agreement-compliance</td>
+    <td>
+      <p>terms-compliance</p>
+      <p>sla-compliance</p>
+    </td>
+    <td>
+      <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
+      <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
+      <p><a href="#salmonada">Muller et al.</a></p>
+      <p><a href="#billing_life_cycle">Garcia et al.</a></p>
+    </td>
+    <td>Constraint programming</td>
+    <td>Dynamic</td>
+    <td>CA</td>
+  </tr>
+</table>
+
 
 
 
