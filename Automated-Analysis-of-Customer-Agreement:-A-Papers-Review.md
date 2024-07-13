@@ -978,9 +978,7 @@ privacy policy.
 >
 >| Paper                                          | Operation                           | Paradigm               | Analysis | Artefact| 
 >|------------------------------------------------|-------------------------------------|------------------------|----------|---------|
->| 1. [P.W.H. Chung et al.](#dynamic-compliance)  | runtime-regulation-compliance       | Semantic Web           | Dynamic  |    -    |
 >| 2. [Lomuscio et al.](#sla-runtime-monitoring)  | agreement-compliance                | Constraint programming | Dynamic  |Terms and SLA|
->| 3. [Panesar-Walawege et al.](#compliance-standards)  | runtime-regulation-compliance | Model Driven Engineering | Dynamic  |     -   |
 >| 4. [Muller et al.](#salmonada)                 | agreement-compliance                | Constraint programming | Dynamic  | SLA     |
 >| 5. [Zeni et al.](#GaiusT)                      | information-extraction              | Semantic Web           | Static   | Terms   |
 >| 6. [Pande Joshi et](#a-sla)                    | information-extraction              | Semantic Web           | Static   | SLA     |
