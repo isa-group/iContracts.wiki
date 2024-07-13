@@ -297,7 +297,7 @@ SLA Violations at Runtime  \
 >
 > | Operation| Atl. name| Artifact| Activities | Role |Tool| Paradigm| Approach|
 > |----------|----------|---------|------------|------|----|---------|---------|
-> | slo-detection | extract SLA measures | SLA | creation/assessment | both | unnamed | Semantic Web | OWL, RDF y SPARQL |
+> | sli-detection | extract SLA measures | SLA | creation/assessment | both | unnamed | Semantic Web | OWL, RDF y SPARQL |
 >
 > ### Approach
 > * Document Downloading: The system begins by downloading publicly available SLA or customer agreement documents from cloud providers' websites.
@@ -979,9 +979,9 @@ privacy policy.
 >| Paper                                          | Operation                           | Paradigm               | Analysis | Artefact| 
 >|------------------------------------------------|-------------------------------------|------------------------|----------|---------|
 >| [Lomuscio et al.](#sla-runtime-monitoring)  | agreement-compliance                | Constraint programming | Dynamic  |Terms and SLA|
->| [Muller et al.](#salmonada)                 | agreement-compliance                | Constraint programming | Dynamic  | SLA     |
->| [Zeni et al.](#GaiusT)                      | information-extraction              | Semantic Web           | Static   | Terms   |
->| [Pande Joshi et](#a-sla)                    | information-extraction              | Semantic Web           | Static   | SLA     |
+>| [Muller et al.](#salmonada)                 | sla-compliance                      | Constraint programming | Dynamic  | SLA     |
+>| [Zeni et al.](#GaiusT)                      | obligations-rigths-detection        | Semantic Web           | Static   | Terms   |
+>| [Pande Joshi et](#a-sla)                    | sli-detection                       | Semantic Web           | Static   | SLA     |
 >| [De Marco et al. ](#slo-extractor)          | information-extraction              | Classic NLP            | Static   | SLA     |
 >| [Harkous et al.](#polisis)                  | regulation-compliance and legal-question-answering | NLP     | Static   | Terms   |
 >| [Lippi et al.](#claudette)                  | information-extraction              | Classic NLP            | Static   | Terms   |
