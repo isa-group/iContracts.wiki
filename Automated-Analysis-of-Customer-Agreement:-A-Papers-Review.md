@@ -953,27 +953,6 @@ privacy policy.
 <br>
 
 > ## Summary of results obtained<a name="results"></a>
->
->| | NLP | NLP | NLP | NLP | NLP | NLP | NLP | NLP || CP | CP | CP || Rule-Based | Rule-Based| Rule-Based || Web Semantic | Web Semantic |
->|-|-----|-----|-----|-----|-----|-----|-----|-----|-|---|----|----|-|-----------|-----------|-----------|-|---------|---------|
->| |[De Marco et al. ](#slo-extractor)|[Harkous et al.](#polisis)| [Lippi et al.](#claudette)| [Torre et al.](#AI-assisted) | [F. Ruggeri et al.](#rationale) | [Amaral et al.](#gdpr-privacy) | [Ganapathy et al.](#rich_framework) | [Molino et al.](#ican) | | [Lomuscio et al.](#sla-runtime-monitoring) | [Muller et al.](#salmonada) | [Fresno et al.](#semi-automated-capacity) | | [Garcia et al.](#billing_life_cycle) | [A. García-Fernández et al.](#pricing4SaaS) | [Fresno et al.](#pricing4APIs) | | [Zeni et al.](#GaiusT) | [Pande Joshi et](#a-sla) |
->|sla-compliance                      |   |   |   |   |   |   |   |   || + | + |   || + |   |   ||   |   |
->|gdpr-compliance                     |   | + |   | + |   | + |   |   ||   |   |   ||   |   |   ||   |   |
->|slo-detection                       | + |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   | + |
->|unfair-terms-detection              |   |   | + |   | + |   |   |   ||   |   |   ||   |   |   ||   |   |
->|obligations-rights-actor-detection  |   |   |   |   |   |   | + | + ||   |   |   ||   |   |   ||   |   |
->|contracts-compliance                |   |   |   |   |   |   |   |   || + |   |   ||   |   |   ||   |   |
->|legal-requirements-detection        |   |   |   |   |   |   |   |   ||   |   |   ||   |   |   || + |   |
->|privacy-question-answering          |   | + |   |   |   |   |   |   ||   |   |   ||   |   |   ||   |   |
->|sla-driven-billing                  |   |   |   |   |   |   |   |   ||   |   |   || + |   |   ||   |   |
->|definitions-detection               |   |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   |   |
->|similar-terms-detection             |   |   |   |   |   |   | + |   ||   |   |   ||   |   |   ||   |   |
->|capacity-analysis                   |   |   |   |   |   |   |   |   ||   |   | + ||   |   |   ||   |   |
->|price-consumption-analysis          |   |   |   |   |   |   |   |   ||   |   |   ||   | + |   ||   |   |
->|pricing-consistency                 |   |   |   |   |   |   |   |   ||   |   |   ||   |   | + ||   |   |
-
-<br>
-
 >### General
 >
 >| Paper                                          | Operation                           | Paradigm               | Analysis | Artefact| 
@@ -995,6 +974,12 @@ privacy policy.
 >| [Molino et al.](#ican)                     | obligations-rights-detection             | NLP                    | Static   | SLA     |
 >| [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | Rule-based             | Dynamic  | Pricing |
 >| [Fresno et al.](#pricing4APIs)             | consistency-analysis                | Rule-based             | Static   | Pricing |
+>
+>
+>
+>| General              | Operation     | Papers    |  Paradigm |  Analysis | Artefact|
+>|----------------------|-----------|-----------|-----------|---------|
+>| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | <p>[Lomuscio et al.](#sla-runtime-monitoring)<p><br><p><p>| Constraint programming | Dynamic  | CA |
 
 
 
