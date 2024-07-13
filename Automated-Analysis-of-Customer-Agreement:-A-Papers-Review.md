@@ -1129,13 +1129,14 @@ privacy policy.
     </tr>
     <tr>
       <td rowspan="8">Others operations</td>
-      <td rowspan="2">dynamic-pricing</td>
+      <td>sla-driven-billing</td>
       <td><a href="#billing_life_cycle">Garcia et al.</a></td>
       <td>logical operators and rules-based</td>
       <td>Dynamic</td>
       <td>Pricing</td>
     </tr>
     <tr>
+      <td>dynamic-pricing</td>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
       <td>No Proposal</td>
       <td>Dynamic</td>
