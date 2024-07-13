@@ -1023,7 +1023,7 @@ privacy policy.
     </tr>
     <tr>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td></td>
+      <td>No Proposal</td>
       <td>Dynamic</td>
       <td>SLA</td>
     </tr>
@@ -1171,7 +1171,7 @@ privacy policy.
     <tr>
       <td>runtime-regulation-compliance</td>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td></td>
+      <td>No Proposal</td>
       <td>Dynamic</td>
       <td>Term, Pricing and SLA</td>
     </tr>
