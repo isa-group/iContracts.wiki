@@ -984,11 +984,11 @@ privacy policy.
 >| [Pande Joshi et](#a-sla)                    | sli-detection                       | Semantic Web           | Static   | SLA     |
 >| [De Marco et al. ](#slo-extractor)          | sli-detection, slo-detection        | Classic NLP            | Static   | SLA     |
 >| [Harkous et al.](#polisis)                  | gdpr-compliance and legal-question-answering | NLP     | Static   | Terms   |
->| [Lippi et al.](#claudette)                  | unfair-terms-directive-compliance (93/13/EEC-compliance)| Classic NLP            | Static   | Terms   |
+>| [Lippi et al.](#claudette)                  | uctd-compliance                     | Classic NLP            | Static   | Terms   |
 >| [Torre et al.](#AI-assisted)               | gdpr-compliance               | Classic NLP            | Static   | Terms   |
 >| [Garcia et al.](#billing_life_cycle)       | sla-compliance and dynamic-pricing | logical operators and rules-based | Dynamic | SLA and Pricing |
 >| [Amaral et al.](#gdpr-privacy)             | gdpr-compliance               | Classic NLP            | Static   | Terms   |
->| [F. Ruggeri et al.](#rationale)            | 93/13/EEC-compliance and non-compliance-rationale | Classic NLP     | Static   | Terms   |
+>| [F. Ruggeri et al.](#rationale)            | uctd-compliance and uctd-compliance-rationale | Classic NLP     | Static   | Terms   |
 >| [Ganapathy et al.](#rich_framework)        | sli-detection, service-credit-detection, definitions-detection, obligations-rigths-detection | Classic NLP and Semantic Web | Static | SLA |
 >| [Bo Li et al.](#pricing-operation)         | dynamic-pricing, capacity-analysis, agreement-compliance, runtime-regulation-compliance | | Dynamic | Term, Pricing and SLA |
 >| [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | Static   | Pricing  |  
