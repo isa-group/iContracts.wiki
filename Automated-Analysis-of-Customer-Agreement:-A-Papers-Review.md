@@ -976,40 +976,212 @@ privacy policy.
 >| [Fresno et al.](#pricing4APIs)             | consistency-analysis                | Rule-based             | Static   | Pricing |
 >
 >
->
->| General              | Operation     | Papers    |  Paradigm |  Analysis | Artefact|
->|----------------------|---------------|-----------|-----------|-----------|---------|
->| agreement-compliance | <p>terms-complaince<p><br><p>sla-compliance<p> | <p>[Lomuscio et al.](#sla-runtime-monitoring)<p>[Lomuscio et al.](#sla-runtime-monitoring)<p><p>[Muller et al.](#salmonada)<p><p>[Garcia et al.](#billing_life_cycle)<p> | Constraint programming | Dynamic  | CA |
->
 <table>
-  <tr>
-    <th>General</th>
-    <th>Operation</th>
-    <th>Papers</th>
-    <th>Paradigm</th>
-    <th>Analysis</th>
-    <th>Artefact</th>
-  </tr>
-  <tr>
-    <td rowspan="2">agreement-compliance</td>
-    <td>terms-compliance</td>
-    <td rowspan="2">
-      <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
-      <p><a href="#sla-runtime-monitoring">Lomuscio et al.</a></p>
-      <p><a href="#salmonada">Muller et al.</a></p>
-      <p><a href="#billing_life_cycle">Garcia et al.</a></p>
-    </td>
-    <td rowspan="2">Constraint programming</td>
-    <td rowspan="2">Dynamic</td>
-    <td rowspan="2">CA</td>
-  </tr>
-  <tr>
-    <td>sla-compliance</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Operation</th>
+      <th>Paper</th>
+      <th>Paradigm</th>
+      <th>Analysis</th>
+      <th>Artefact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="6">agreement-compliance</td>
+      <td rowspan="2">terms-compliance</td>
+      <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a></td>
+      <td>Constraint programming</td>
+      <td>Dynamic</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="4">sla-compliance</td>
+      <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a></td>
+      <td>Constraint programming</td>
+      <td>Dynamic</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#salmonada">Muller et al.</a></td>
+      <td>Constraint programming</td>
+      <td>Dynamic</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#billing_life_cycle">Garcia et al.</a></td>
+      <td>logical operators and rules-based</td>
+      <td>Dynamic</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td></td>
+      <td>Dynamic</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="6">regulation-compliance</td>
+      <td rowspan="3">gdpr-compliance</td>
+      <td><a href="#polisis">Harkous et al.</a></td>
+      <td>NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#AI-assisted">Torre et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#gdpr-privacy">Amaral et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="2">uctd-compliance</td>
+      <td><a href="#claudette">Lippi et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#rationale">F. Ruggeri et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="1">uctd-compliance-rationale</td>
+      <td><a href="#rationale">F. Ruggeri et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="9">text-mining</td>
+      <td rowspan="3">sli-detection</td>
+      <td><a href="#a-sla">Pande Joshi et</a></td>
+      <td>Semantic Web</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#slo-extractor">De Marco et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>Classic NLP and Semantic Web</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>slo-detection</td>
+      <td><a href="#slo-extractor">De Marco et al.</a></td>
+      <td>Classic NLP</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>service-credit-detection</td>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>Classic NLP and Semantic Web</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>definitions-detection</td>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>Classic NLP and Semantic Web</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="3" >obligations-rights-detection</td>
+      <td><a href="#GaiusT">Zeni et al.</a></td>
+      <td>Semantic Web</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>Classic NLP and Semantic Web</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#ican">Molino et al.</a></td>
+      <td>NLP</td>
+      <td>Static</td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="8">Others operations</td>
+      <td rowspan="2">dynamic-pricing</td>
+      <td><a href="#billing_life_cycle">Garcia et al.</a></td>
+      <td>logical operators and rules-based</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td rowspan="2">capacity-analysis</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
+      <td>Term, Pricing and SLA</td>
+    </tr>
+    <tr>
+      <td><a href="#semi-automated-capacity">Fresno et al.</a></td>
+      <td>Constraint programming</td>
+      <td>Static</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>consumption-analysis</td>
+      <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
+      <td>Rule-based</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>consistency-analysis</td>
+      <td><a href="#pricing4APIs">Fresno et al.</a></td>
+      <td>Rule-based</td>
+      <td>Static</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>runtime-regulation-compliance</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td></td>
+      <td>Dynamic</td>
+      <td>Term, Pricing and SLA</td>
+    </tr>
+    <tr>
+      <td>legal-question-answering</td>
+      <td><a href="#polisis">Harkous et al.</a></td>
+      <td>NLP</td>
+      <td>Static</td>
+      <td>Terms</td>
+    </tr>
+  </tbody>
 </table>
-
-
-
-
-
 
