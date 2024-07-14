@@ -1028,7 +1028,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="7">regulation-compliance</td>
+      <td rowspan="6">regulation-compliance</td>
       <td rowspan="3">privacy-policies-gdpr-compliance</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
@@ -1055,13 +1055,6 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td><a href="#rationale">F. Ruggeri et al.</a></td>
-      <td>Classic NLP</td>
-      <td>Static</td>
-      <td>Terms</td>
-    </tr>
-    <tr>
-      <td rowspan="1">tos-uctd-compliance-rationale</td>
       <td><a href="#rationale">F. Ruggeri et al.</a></td>
       <td>Classic NLP</td>
       <td>Static</td>
