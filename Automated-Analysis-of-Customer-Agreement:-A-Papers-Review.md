@@ -693,8 +693,8 @@ privacy policy.
 > |------------|-----------|---------|-----------|--------|-------|----------|-----------|
 > | dynamic-pricing |  | pricing| execution | both | - | - | - |
 > | capacity-analysis |  | pricing| execution | both | - | - | - |
-> | agreement-compliance | QoS | ca| execution | both | - | - | - |
-> | runtime-regulation-compliance | Competition and privacy for apps | ca| execution | both | - | - | - |
+> | sla-compliance | QoS | ca| execution | both | - | - | - |
+> | terms-compliance | Competition and privacy for apps | ca| execution | both | - | - | - |
 > 
 > ### Approach
 >
