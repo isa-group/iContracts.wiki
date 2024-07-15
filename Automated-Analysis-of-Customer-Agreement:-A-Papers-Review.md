@@ -1131,7 +1131,7 @@ privacy policy.
     </tr>
     <tr>
       <td><a href="#sla-driven-capacity">Yousri Kouki</a></td>
-      <td></td>
+      <td>Queueing theory</td>
       <td>SLA</td>
     </tr>
     <tr>
