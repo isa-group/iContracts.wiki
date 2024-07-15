@@ -1,6 +1,7 @@
 >## Contents
 >  1. [P.W.H. Chung et al. 2008 KBS](#dynamic-compliance)
 >  2. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
+>  3. [Yousri Kouki et al. 2012](#sla-driven-capacity)
 >  3. [Panesar-Walawege et al. 2013  Inform Software Tech](#compliance-standards)
 >  4. [Muller et al. 2014 TSC](#salmonada)
 >  5. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
@@ -1121,7 +1122,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="7">Others operations</td>
+      <td rowspan="8">Others operations</td>
       <td>privacy-question-answering</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
@@ -1150,18 +1151,17 @@ privacy policy.
       <td>Pricing</td>
     </tr>
     <tr>
-      <td>dynamic-pricing</td>
+      <td rowspan="2">sla-driven-capacity-planning</td>
       <td><a href="#pricing-operation">Bo Li et al.</a></td>
       <td>No Proposal</td>
       <td>Dynamic</td>
-      <td>Pricing</td>
+      <td>SLA</td>
     </tr>
     <tr>
-      <td>capacity-monitoring</td>
-      <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td>No Proposal</td>
+      <td><a href="#sla-driven-capacity">Yousri Kouki</a></td>
+      <td></td>
       <td>Dynamic</td>
-      <td>Term, Pricing and SLA</td>
+      <td>SLA</td>
     </tr>
     <tr>
       <td>pricing-driven-feature-toggling</td>
@@ -1170,6 +1170,14 @@ privacy policy.
       <td>Dynamic</td>
       <td>Pricing</td>
     </tr>
+    <tr>
+      <td>dynamic-pricing</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
+    </tr>
+    
   </tbody>
 </table>
 
