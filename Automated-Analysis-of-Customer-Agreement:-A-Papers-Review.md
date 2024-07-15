@@ -2,23 +2,24 @@
 >  1. [P.W.H. Chung et al. 2008 KBS](#dynamic-compliance)
 >  2. [Lomuscio et al. 2011 Fundam. Inform.](#sla-runtime-monitoring)
 >  3. [Yousri Kouki et al. 2012](#sla-driven-capacity)
->  3. [Panesar-Walawege et al. 2013  Inform Software Tech](#compliance-standards)
->  4. [Muller et al. 2014 TSC](#salmonada)
->  5. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
->  6. [Pande Joshi et al. 2015 IC2E](#a-sla)
->  7. [De Marco et al. 2016 CLOSER](#slo-extractor)
->  8. [Harkous et al. 2018 USENIX](#polisis)
->  9. [Lippi et al. 2019 ICAIL](#claudette)
->  10. [Torre et al. 2020 RE](#AI-assisted)
->  11. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
->  12. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
->  13. [F. Ruggeri et al. 2022 ICAIL](#rationale)
->  14. [Bo Li et al. 2022 POMS](#pricing-operation)
->  15. [Ganapathy et al. 2023 TSC](#rich_framework)
->  16. [Fresno et al. 2023 GECON](#semi-automated-capacity)
->  17. [Molino et al. 2024 ICSOC](#ican)
->  18. [A. García-Fernández et al. ICWE](#pricing4SaaS)
->  19. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
+>  4. [Panesar-Walawege et al. 2013  Inform Software Tech](#compliance-standards)
+>  5. [Muller et al. 2014 TSC](#salmonada)
+>  6. [Zeni et al. 2015 REQUIR ENG](#GaiusT)
+>  7. [Pande Joshi et al. 2015 IC2E](#a-sla)
+>  8. [De Marco et al. 2016 CLOSER](#slo-extractor)
+>  9. [Harkous et al. 2018 USENIX](#polisis)
+>  10. [Guido Governatori et al. 2018 ICAIL](#smart-contracts)
+>  11. [Lippi et al. 2019 ICAIL](#claudette)
+>  12. [Torre et al. 2020 RE](#AI-assisted)
+>  13. [Garcia et al. 2021 IEEE Access](#billing_life_cycle)
+>  14. [Amaral et al. 2021 IEEE TSE](#gdpr-privacy) 
+>  15. [F. Ruggeri et al. 2022 ICAIL](#rationale)
+>  16. [Bo Li et al. 2022 POMS](#pricing-operation)
+>  17. [Ganapathy et al. 2023 TSC](#rich_framework)
+>  18. [Fresno et al. 2023 GECON](#semi-automated-capacity)
+>  19. [Molino et al. 2024 ICSOC](#ican)
+>  20. [A. García-Fernández et al. ICWE](#pricing4SaaS)
+>  21. [Fresno et al. 2024 Comput. Stand. Inter. ](#pricing4APIs)
 
 <br>
 
@@ -30,8 +31,7 @@
 
 > ## Summary of papers analysed
 >
-
->>### General<a name="dynamic-compliance"></a>
+> ### General<a name="dynamic-compliance"></a>
 >
 > `Paper title`: Compliance Flow – Managing the compliance of dynamic and complex processes \
 > `Authors`: Paul W.H. Chung, Larry Y.C. Cheung, Colin H.C. Machin \
@@ -126,6 +126,49 @@
 
 <br>
 
+>### General<a name="sla-driven-capacity"></a>
+>
+> `Paper title`: SLA-driven capacity planning for Cloud applications \
+> `Authors`: Yousri Kouki and Thomas Ledoux  \
+> `Publication`: 4th IEEE International Conference on Cloud Computing Technology and Science Proceedings \
+> `Year`: 2012 \
+> `DOI/URL`: 10.1109/CloudCom.2012.6427519
+>
+> ### Summary
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`:  \
+> `Analysis Type`:  \
+> `Challenge`: 
+>
+> | Operation  | Atl. name | Artefact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> | |   |  | | |  | | |
+> 
+> ### Approach
+>
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+
+<br>
 
 >>### General<a name="compliance-standards"></a>
 >
@@ -421,6 +464,51 @@ SLA Violations at Runtime  \
 > `Name`: OPP-115 \
 > `Url`: https://www.usableprivacy.org/data \
 > `Available`: Yes
+
+<br>
+
+
+>### General<a name="smart-contracts"></a>
+>
+> `Paper title`: On legal contracts, imperative and declarative smart contracts, and blockchain systems\
+> `Authors`: Guido Governatori, Florian Idelberger, Zoran Milosevic, Regis Riveret, Giovanni Sartor and Xiwei Xu \
+> `Publication`: Artificial Intelligence and Law \
+> `Year`: 2018 \
+> `DOI/URL`: https://doi.org/10.1007/s10506-018-9223-3
+>
+> ### Summary
+> 
+>
+>### Analyses
+>
+> `Mentions Automated Analysis`:  \
+> `Analysis Type`:  \
+> `Challenge`: 
+>
+> | Operation  | Atl. name | Artefact| Activities | Role |  Tool | Paradigm  | Approach  |
+> |------------|-----------|---------|-----------|--------|-------|----------|-----------|
+> | |   |  | | |  | | |
+> 
+> ### Approach
+>
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`:
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`: 
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
 
 <br>
 
@@ -990,11 +1078,16 @@ privacy policy.
   </thead>
   <tbody>
     <tr>
-      <td rowspan="11">Dynamic</td>
-      <td rowspan="6">agreement-compliance</td>
-      <td rowspan="2">terms-compliance</td>
+      <td rowspan="12">Dynamic</td>
+      <td rowspan="7">agreement-compliance</td>
+      <td rowspan="3">terms-compliance</td>
       <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a></td>
       <td>Constraint programming</td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td><a href="#smart-contracts">Guido Governatori et al.</a></td>
+      <td></td>
       <td>Terms</td>
     </tr>
     <tr>
