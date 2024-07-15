@@ -1028,7 +1028,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="4">regulation-compliance</td>
+      <td rowspan="5">regulation-compliance</td>
       <td rowspan="3">privacy-policies-gdpr-compliance</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
