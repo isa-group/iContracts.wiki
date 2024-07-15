@@ -1130,7 +1130,7 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td>consistency-analysis</td>
+      <td>pricing-validity</td>
       <td><a href="#pricing4APIs">Fresno et al.</a></td>
       <td>Rule-based</td>
       <td>Static</td>
