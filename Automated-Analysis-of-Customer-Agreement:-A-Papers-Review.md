@@ -1164,7 +1164,7 @@ privacy policy.
       <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
-      <td>consumption-analysis</td>
+      <td>pricing-driven-feature-toggling</td>
       <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
       <td>Rule-based</td>
       <td>Dynamic</td>
