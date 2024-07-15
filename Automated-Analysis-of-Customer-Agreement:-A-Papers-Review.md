@@ -477,7 +477,7 @@ SLA Violations at Runtime  \
 > `DOI/URL`: https://doi.org/10.1007/s10506-018-9223-3
 >
 > ### Summary
-> 
+> This paper addresses the conceptual connection between legal contracts and smart contracts. It investigates the legal and technical issues relative to the use of smart contracts expected to have legal effects, and thus it contributes to the implementation and use of smart contracts as legally binding agreements.
 >
 >### Analyses
 >
