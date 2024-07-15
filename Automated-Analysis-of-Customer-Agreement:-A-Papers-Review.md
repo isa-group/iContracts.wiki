@@ -1083,7 +1083,7 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td rowspan="9">text-mining</td>
+      <td rowspan="9">text-analysis</td>
       <td rowspan="3">sli-detection</td>
       <td><a href="#a-sla">Pande Joshi et</a></td>
       <td>Semantic Web</td>
