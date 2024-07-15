@@ -1087,7 +1087,7 @@ privacy policy.
     </tr>
     <tr>
       <td><a href="#smart-contracts">Guido Governatori et al.</a></td>
-      <td></td>
+      <td>Smart Contracts</td>
       <td>Terms</td>
     </tr>
     <tr>
