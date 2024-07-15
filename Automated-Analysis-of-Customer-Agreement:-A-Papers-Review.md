@@ -1129,20 +1129,6 @@ privacy policy.
       <td>Terms</td>
     </tr>
     <tr>
-      <td>sla-driven-billing</td>
-      <td><a href="#billing_life_cycle">Garcia et al.</a></td>
-      <td>logical operators and rules-based</td>
-      <td>Dynamic</td>
-      <td>Pricing</td>
-    </tr>
-    <tr>
-      <td>dynamic-pricing</td>
-      <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td>No Proposal</td>
-      <td>Dynamic</td>
-      <td>Pricing</td>
-    </tr>
-    <tr>
       <td>consistency-analysis</td>
       <td><a href="#pricing4APIs">Fresno et al.</a></td>
       <td>Rule-based</td>
@@ -1154,6 +1140,20 @@ privacy policy.
       <td><a href="#semi-automated-capacity">Fresno et al.</a></td>
       <td>Constraint programming</td>
       <td>Static</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>sla-driven-billing</td>
+      <td><a href="#billing_life_cycle">Garcia et al.</a></td>
+      <td>logical operators and rules-based</td>
+      <td>Dynamic</td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>dynamic-pricing</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>No Proposal</td>
+      <td>Dynamic</td>
       <td>Pricing</td>
     </tr>
     <tr>
