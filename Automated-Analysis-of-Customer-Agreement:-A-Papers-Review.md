@@ -1028,7 +1028,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="5">regulation-compliance</td>
+      <td rowspan="4">regulation-compliance</td>
       <td rowspan="3">privacy-policies-gdpr-compliance</td>
       <td><a href="#polisis">Harkous et al.</a></td>
       <td>NLP</td>
@@ -1059,14 +1059,6 @@ privacy policy.
       <td>Classic NLP</td>
       <td>Static</td>
       <td>Terms</td>
-    </tr>
-    <tr>
-      <td rowspan="1">runtime-regulation-compliance</td>
-      <td>runtime-regulation-compliance</td>
-      <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td>No Proposal</td>
-      <td>Dynamic</td>
-      <td>Term, Pricing and SLA</td>
     </tr>
     <tr>
       <td rowspan="9">text-mining</td>
