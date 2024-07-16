@@ -1078,7 +1078,7 @@ privacy policy.
   </thead>
   <tbody>
     <tr>
-      <td rowspan="12">Dynamic</td>
+      <td rowspan="11">Dynamic</td>
       <td rowspan="7">agreement-compliance</td>
       <td rowspan="3">terms-compliance</td>
       <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a></td>
