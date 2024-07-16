@@ -1117,7 +1117,7 @@ privacy policy.
       <td>SLA</td>
     </tr>
     <tr>
-      <td rowspan="5">CA driven SaaS</td>
+      <td rowspan="4">CA driven SaaS</td>
       <td>sla-driven-billing</td>
       <td><a href="#billing_life_cycle">Garcia et al.</a></td>
       <td>logical operators and rules-based</td>
@@ -1138,12 +1138,6 @@ privacy policy.
       <td>pricing-driven-feature-toggling</td>
       <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
       <td>Rule-based</td>
-      <td>Pricing</td>
-    </tr>
-    <tr>
-      <td>dynamic-pricing</td>
-      <td><a href="#pricing-operation">Bo Li et al.</a></td>
-      <td>No Proposal</td>
       <td>Pricing</td>
     </tr>
     <tr>
