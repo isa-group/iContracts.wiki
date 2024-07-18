@@ -1078,10 +1078,15 @@ privacy policy.
   </thead>
   <tbody>
     <tr>
-      <td rowspan="10">Static</td>
-      <td rowspan="5">Text Analysis</td>
+      <td rowspan="11">Static</td>
+      <td rowspan="6">Text Analysis</td>
       <td rowspan="1">sli-detection</td>
       <td><a href="#a-sla">Pande Joshi et</a>, <a href="#slo-extractor">De Marco et al.</a>, <a href="#rich_framework">Ganapathy et al.</a>, <a href="#slo-extractor">De Marco et al.</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="1">slo-detection</td>
+      <td><a href="#slo-extractor">De Marco et al.</a></td>
       <td>SLA</td>
     </tr>
     <tr>
