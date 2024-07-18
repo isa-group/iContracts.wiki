@@ -1065,6 +1065,99 @@ privacy policy.
 >| [Fresno et al.](#pricing4APIs)             | consistency-analysis                | Rule-based             | Static   | Pricing |
 >
 >
+
+<table>
+  <thead>
+    <tr>
+      <th>Analysis</th>
+      <th>Type</th>
+      <th>Operation</th>
+      <th>Paper</th>
+      <th>Artefact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5">Dynamic</td>
+      <td rowspan="2">agreement-compliance</td>
+      <td rowspan="1">terms-compliance</td>
+      <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a>, <a href="#smart-contracts">Guido Governatori et al.</a>, <a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="1">sla-compliance</td>
+      <td><a href="#sla-runtime-monitoring">Lomuscio et al.</a>, <a href="#salmonada">Muller et al.</a>, <a href="#billing_life_cycle">Garcia et al.</a>, <a href="#pricing-operation">Bo Li et al.</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="3">CA driven SaaS</td>
+      <td>sla-driven-billing</td>
+      <td><a href="#billing_life_cycle">Garcia et al.</a></td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td rowspan="1">sla-driven-capacity-planning</td>
+      <td><a href="#pricing-operation">Bo Li et al.</a>, <a href="#sla-driven-capacity">Yousri Kouki</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>pricing-driven-feature-toggling</td>
+      <td><a href="#pricing4SaaS">A. García-Fernández et al.</a></td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td rowspan="9">Static</td>
+      <td rowspan="2">regulation-compliance</td>
+      <td rowspan="1">gdpr-compliance</td>
+      <td><a href="#polisis">Harkous et al.</a>, <a href="#AI-assisted">Torre et al.</a>, <a href="#gdpr-privacy">Amaral et al.</a></td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="1">uctd-compliance</td>
+      <td><a href="#claudette">Lippi et al.</a>, <a href="#rationale">F. Ruggeri et al.</a></td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="4">text-analysis</td>
+      <td rowspan="1">sli-detection</td>
+      <td><a href="#a-sla">Pande Joshi et</a>, <a href="#slo-extractor">De Marco et al.</a>, <a href="#rich_framework">Ganapathy et al.</a>, <a href="#slo-extractor">De Marco et al.</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>service-credit-detection</td>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td>definitions-detection</td>
+      <td><a href="#rich_framework">Ganapathy et al.</a></td>
+      <td>SLA</td>
+    </tr>
+    <tr>
+      <td rowspan="1">obligations-rights-detection</td>
+      <td><a href="#GaiusT">Zeni et al.</a>, <a href="#rich_framework">Ganapathy et al.</a>, <a href="#ican">Molino et al.</a></td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td rowspan="3">Others operations</td>
+      <td>privacy-question-answering</td>
+      <td><a href="#polisis">Harkous et al.</a></td>
+      <td>Terms</td>
+    </tr>
+    <tr>
+      <td>pricing-validity</td>
+      <td><a href="#pricing4APIs">Fresno et al.</a></td>
+      <td>Pricing</td>
+    </tr>
+    <tr>
+      <td>lama-capacity-analysis</td>
+      <td><a href="#semi-automated-capacity">Fresno et al.</a></td>
+      <td>Pricing</td>
+    </tr>
+  </tbody>
+</table>
+
+
 <table>
   <thead>
     <tr>
@@ -1241,4 +1334,5 @@ privacy policy.
     </tr>
   </tbody>
 </table>
+
 
