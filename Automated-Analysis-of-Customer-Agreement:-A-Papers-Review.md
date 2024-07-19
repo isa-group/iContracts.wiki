@@ -1042,29 +1042,6 @@ privacy policy.
 <br>
 
 > ## Summary of results obtained<a name="results"></a>
->### General
->
->| Paper                                          | Operation                           | Paradigm               | Analysis | Artefact| 
->|------------------------------------------------|-------------------------------------|------------------------|----------|---------|
->| [Lomuscio et al.](#sla-runtime-monitoring)  | agreement-compliance                | Constraint programming | Dynamic  |Terms and SLA|
->| [Muller et al.](#salmonada)                 | sla-compliance                      | Constraint programming | Dynamic  | SLA     |
->| [Zeni et al.](#GaiusT)                      | obligations-rigths-detection        | Semantic Web           | Static   | Terms   |
->| [Pande Joshi et](#a-sla)                    | sli-detection                       | Semantic Web           | Static   | SLA     |
->| [De Marco et al. ](#slo-extractor)          | sli-detection, slo-detection        | Classic NLP            | Static   | SLA     |
->| [Harkous et al.](#polisis)                  | gdpr-compliance and legal-question-answering | NLP     | Static   | Terms   |
->| [Lippi et al.](#claudette)                  | uctd-compliance                     | Classic NLP            | Static   | Terms   |
->| [Torre et al.](#AI-assisted)               | gdpr-compliance               | Classic NLP            | Static   | Terms   |
->| [Garcia et al.](#billing_life_cycle)       | sla-compliance and dynamic-pricing | logical operators and rules-based | Dynamic | SLA and Pricing |
->| [Amaral et al.](#gdpr-privacy)             | gdpr-compliance               | Classic NLP            | Static   | Terms   |
->| [F. Ruggeri et al.](#rationale)            | uctd-compliance and uctd-compliance-rationale | Classic NLP     | Static   | Terms   |
->| [Ganapathy et al.](#rich_framework)        | sli-detection, service-credit-detection, definitions-detection, obligations-rigths-detection | Classic NLP and Semantic Web | Static | SLA |
->| [Bo Li et al.](#pricing-operation)         | dynamic-pricing, capacity-analysis, agreement-compliance, runtime-regulation-compliance | | Dynamic | Term, Pricing and SLA |
->| [Fresno et al.](#semi-automated-capacity)  | capacity-analysis                   | Constraint programming | Static   | Pricing  |  
->| [Molino et al.](#ican)                     | obligations-rights-detection             | NLP                    | Static   | SLA     |
->| [A. García-Fernández et al.](#pricing4SaaS)| consumption-analysis                | Rule-based             | Dynamic  | Pricing |
->| [Fresno et al.](#pricing4APIs)             | consistency-analysis                | Rule-based             | Static   | Pricing |
->
->
 
 <table>
   <thead>
@@ -1166,6 +1143,7 @@ privacy policy.
   </tbody>
 </table>
 
+>### Augmented summary
 
 <table>
   <thead>
