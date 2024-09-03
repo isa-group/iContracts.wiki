@@ -1,18 +1,18 @@
 >## Contents
->  1. [Travis D. Breaux et al. 2006 ICRE](#automating_extraction_o_r)
+>  1. [Travis D. Breaux et al. 2006 ICRE](#r_o_align_requirements)
 >  2. [Kiyavitskaya, N. et al. 2008 ICCM](#automating_extraction_o_r)
 >  3. [Adam Zachary Wyner et al. 2011 AIA](#rule_extraction)
 >  4. [John J. Camilleri et al. 2018 SAC](#normative_documents)
 >  5. [Elliott Ash et al. 2020 ICDMW](#unsupervised_extraction_o_r)
 >  6. [Vivek Joshi et al. 2021 ESEC/FSE](#domain_adaptation_deontic_modalities)
->  7. [Gokul Rejithkumar et al. 2023 REW](#deontic_modalities)
-
-
+>  7. [Abhilasha Sancheti et al. 2022 CEMNLP](#agent_specific_deontic)
+>  8. [Gokul Rejithkumar et al. 2023 REW](#deontic_modalities)
+>  9. [Abhilasha Sancheti et al. 2023 CEMNLP](#read_contract)
 
 <br>
 
 >
-> ### 1. General<a name=""></a>
+> ### 1. General<a name="r_o_align_requirements"></a>
 >
 > `Paper title`: Towards Regulatory Compliance: Extracting Rights and Obligations to Align Requirements with Regulations \
 > `Authors`: Travis D. Breaux, Matthew W. Vail and Annie I. Antón \
@@ -55,10 +55,9 @@
 >
 
 <br>
-14th IEEE International Conference on Requirements Engineering
 
 >
-> ### 1. General<a name="automating_extraction_o_r"></a>
+> ### 2. General<a name="automating_extraction_o_r"></a>
 >
 > `Paper title`: Automating the Extraction of Rights and Obligations for Regulatory Compliance \
 > `Authors`: Kiyavitskaya, N. et al. \
