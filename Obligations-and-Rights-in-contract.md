@@ -262,8 +262,7 @@
 > | deontic modalities detection (obligations, permissions and prohibition) | | NLP | Rule-based, RNN and LLM |
 > 
 > ### Approach
->
-<img width="1004" alt="approach" src="https://github.com/user-attachments/assets/3c83357b-9781-41bf-a07c-a45db3d5686a">
+><img width="1004" alt="approach" src="https://github.com/user-attachments/assets/3c83357b-9781-41bf-a07c-a45db3d5686a">
 >
 > #### Code
 >
