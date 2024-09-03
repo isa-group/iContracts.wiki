@@ -378,44 +378,45 @@
 >
 > ### 9. General<a name="read_contract"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: What to Read in a Contract? Party-Specific Summarization of Legal Obligations, Entitlements, and Prohibitions\
+> `Authors`: Abhilasha Sancheti, Aparna Garimella, Balaji Vasan Srinivasan, Rachel Rudinger \
+> `Publication`: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing \
+> `Year`: 2023\
+> `DOI/URL`: 10.18653/v1/2023.emnlp-main.909
 >
 > ### Summary
-> 
+> It presents a novel task of party-specific extractive summarisation for legal contracts, focusing on key obligations, entitlements, and prohibitions tailored to each party's specific interests. This task is formally defined as the generation of an extractive summary from a contract C, comprising a sequence of sentences (c1, c2, ... cn), for a designated party P. The summary aims to highlight the most important mo obligations, me entitlements, and mp prohibitions, where each category mi (for i ∈ {o, e, p}) contains fewer sentences than the total number in the contract. To support this task, the authors developed a dataset of approximately 293,000 sentence pairs from lease agreements, annotated for importance by legal experts. They built a system named CONTRASUM that includes two components: a Content Categoriser to detect relevant sentences and an Importance Ranker to prioritise them based on their significance to the party. Despite its promising performance in automated and human evaluations, the system shows potential for further enhancement, particularly towards the development of abstractive summarisation methods.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
+> `Mentions Automated Analysis`: No\
+> `Obligations and rights`: "Motivated by the different categories in the software license summaries available at TL;DRLegal2 describing what
+users must, can, and cannot do under a license, we define rights and duties in terms of deontic modalities: obligations (“must”), entitlements (“can”), and prohibitions (“cannot”)."
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (obligations, entitlements and prohibition) | | NLP | LLM |
+> | importance ranking | | NLP | LLM |
 > 
 > ### Approach
->
+> <img width="549" alt="approach" src="https://github.com/user-attachments/assets/e9fd690b-d6b6-45ab-bb89-b7a9b5ed9171">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: LexDeMod \
+> `Url`: https://github.com/adobe-research/LexDeMod \
+> `Available`: Yes
 >
 
 <br>
