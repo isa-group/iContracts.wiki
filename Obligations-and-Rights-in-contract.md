@@ -102,7 +102,7 @@
 <br>
 
 >
-> ### 2. General<a name="rule_extraction"></a>
+> ### 3. General<a name="rule_extraction"></a>
 >
 > `Paper title`: On Rule Extraction from Regulations \
 > `Authors`: Adam Wyner and Wim Peters \
@@ -149,7 +149,7 @@
 <br>
 
 >
-> ### 2. General<a name="normative_documents"></a>
+> ### 4. General<a name="normative_documents"></a>
 >
 > `Paper title`: A Web-Based Tool for Analysing Normative Documents in English \
 > `Authors`: John J. Camilleri and Mohammad Reza Haghshenas and Gerardo Schneider \
@@ -194,7 +194,7 @@
 <br>
 
 >
-> ### 3. General<a name="unsupervised_extraction_o_r"></a>
+> ### 5. General<a name="unsupervised_extraction_o_r"></a>
 >
 > `Paper title`: Unsupervised Extraction of Workplace Rights and Duties from Collective Bargaining Agreements \
 > `Authors`: E. Ash, J. Jacobs, B. MacLeod, S. Naidu and D. Stammbach \
@@ -239,59 +239,13 @@
 <br>
 
 >
-> ### 5. General<a name=""></a>
->
-> `Paper title`: Automated Identification of Deontic Modalities in Software Engineering Contracts: A Domain Adaptation-based Generative Approach \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: 2023 \
-> `DOI/URL`: 
->
-> ### Summary
-> 
-> 
->### Analyses
->
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
->
-> | Operation  |  Tool | Paradigm  | Approach  |
-> |------------|-------|-----------|-----------|
-> |  | | | |
-> 
-> ### Approach
->
->
-> #### Code
->
-> `Code Url`:  \
-> `Available`: 
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-
-<br>
-
-
->
 > ### 6. General<a name=""></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Domain Adaptation for an Automated Classification of Deontic Modalities in Software Engineering Contracts \
+> `Authors`: Joshi, Vivek and Anish, Preethu Rose and Ghaisas, Smita \
+> `Publication`: Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering \
+> `Year`: 2021 \
+> `DOI/URL`: 10.1145/3468264.3473921
 >
 > ### Summary
 > 
@@ -329,15 +283,14 @@
 
 <br>
 
-
 >
-> ### 7. General<a name=""></a>
+> ### 7. General<a name="agent_specific_deontic"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Agent-Specific Deontic Modality Detection in Legal Language\
+> `Authors`: Sancheti, Abhilasha and Garimella, Aparna and Srinivasan, Balaji and Rudinger, Rachel \
+> `Publication`: Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing \
+> `Year`: 2022 \
+> `DOI/URL`: 10.18653/v1/2022.emnlp-main.795
 >
 > ### Summary
 > 
@@ -422,103 +375,8 @@
 <br>
 
 
-
 >
 > ### 9. General<a name=""></a>
->
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
->
-> ### Summary
-> 
-> 
->### Analyses
->
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
->
-> | Operation  |  Tool | Paradigm  | Approach  |
-> |------------|-------|-----------|-----------|
-> |  | | | |
-> 
-> ### Approach
->
->
-> #### Code
->
-> `Code Url`:  \
-> `Available`: 
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-
-<br>
-
-
-
->
-> ### 10. General<a name=""></a>
->
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
->
-> ### Summary
-> 
-> 
->### Analyses
->
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
->
-> | Operation  |  Tool | Paradigm  | Approach  |
-> |------------|-------|-----------|-----------|
-> |  | | | |
-> 
-> ### Approach
->
->
-> #### Code
->
-> `Code Url`:  \
-> `Available`: 
-> 
-> #### Tools
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-> #### Datasets
-> 
-> `Name`:  \
-> `Url`: \
-> `Available`:
->
-
-<br>
-
-
-
->
-> ### 11. General<a name=""></a>
 >
 > `Paper title`: \
 > `Authors`: \
