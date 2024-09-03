@@ -332,44 +332,43 @@
 >
 > ### 8. General<a name="deontic_modalities"></a>
 >
-> `Paper title`: \
-> `Authors`: \
-> `Publication`:  \
-> `Year`: \
-> `DOI/URL`: 
+> `Paper title`: Automated Identification of Deontic Modalities in Software Engineering Contracts: A Domain Adaptation-based Generative Approach \
+> `Authors`: Rejithkumar, Gokul and Anish, Preethu and Ghaisas, Smita \
+> `Publication`: IEEE 31st International Requirements Engineering Conference Workshops (REW) \
+> `Year`: 2023 \
+> `DOI/URL`: 10.1109/REW57809.2023.00020
 >
 > ### Summary
-> 
+> Introduces a method for automating the identification and classification of deontic modalities in software engineering contracts, using text generation and domain adaptation techniques. It advances previous research by employing models such as T5-large, PEGASUS, and GPT-2, with T5-large showing the best performance, achieving high precision and recall. The study incorporates the "Exclusions" modality, previously excluded due to data scarcity, and tests its methods on a new, larger dataset from varied domains to confirm the approach's generalisability. The  contributions include the application of text generation to domain adaptation problems, the inclusion of all relevant deontic modalities, and proving the method's effectiveness across different datasets. Notably, the paper mentions that the datasets used are not publicly available, which may limit reproducibility and external validation of the results.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
+> `Mentions Automated Analysis`: No, they are talking about automated detection or identification \
+> `Obligations and right`: they do not give a definition\
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (obligations, permissions, prohibition and excusions) | | NLP | LLM |
 > 
 > ### Approach
->
+><img width="687" alt="approach" src="https://github.com/user-attachments/assets/5b8788dd-38f1-4e45-8986-2ce7fe574c33">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
