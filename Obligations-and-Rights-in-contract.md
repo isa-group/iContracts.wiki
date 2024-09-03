@@ -239,7 +239,7 @@
 <br>
 
 >
-> ### 6. General<a name=""></a>
+> ### 6. General<a name="domain_adaptation_deontic_modalities"></a>
 >
 > `Paper title`: Domain Adaptation for an Automated Classification of Deontic Modalities in Software Engineering Contracts \
 > `Authors`: Joshi, Vivek and Anish, Preethu Rose and Ghaisas, Smita \
@@ -330,7 +330,7 @@
 
 
 >
-> ### 8. General<a name=""></a>
+> ### 8. General<a name="deontic_modalities"></a>
 >
 > `Paper title`: \
 > `Authors`: \
@@ -376,7 +376,7 @@
 
 
 >
-> ### 9. General<a name=""></a>
+> ### 9. General<a name="read_contract"></a>
 >
 > `Paper title`: \
 > `Authors`: \
