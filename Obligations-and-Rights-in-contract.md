@@ -248,37 +248,39 @@
 > `DOI/URL`: 10.1145/3468264.3473921
 >
 > ### Summary
-> 
+> Investigates the automation of classifying deontic modalities in contracts by using publicly available regulations due to the similarity in their linguistic and taxonomical structures. The challenge of limited access to contract data, primarily due to confidentiality issues, is addressed by leveraging these regulations as a substitute training dataset for neural network models. The dataset utilised in this research is not available to the public. The study evaluates both rule-based methods and advanced neural network techniques, such as Bidirectional Encoder Representations from Transformers (BERT) and Bi-LSTM (Bidirectional Long Short-Term Memory). The rule-based approach proved inefficient for large-scale application, while neural network models, especially BERT, showed high effectiveness, achieving precision and recall rates of 90% and 89.66%, respectively.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
+> `Mentions Automated Analysis`: No\
+> `Obligation`: "A statement in the legal contract requiring a specific commitment from an actor, which she must be made aware of."\
+> `Right`: "A statement in the legal contract that specifies an act that an actor is permitted to or has the right to perform."\
+> `Prohibition`: "A statement in the legal contract that specifies an act that an actor is not permitted to or has no right to perform."\
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (obligations, permissions and prohibition) | | NLP | Rule-based, RNN and LLM |
 > 
 > ### Approach
 >
+<img width="1004" alt="approach" src="https://github.com/user-attachments/assets/3c83357b-9781-41bf-a07c-a45db3d5686a">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
