@@ -305,7 +305,7 @@
 > `Mentions Automated Analysis`: No\
 > `Obligation`: "A statement in the legal contract requiring a specific commitment from an actor, which she must be made aware of."\
 > `Right`: "A statement in the legal contract that specifies an act that an actor is permitted to or has the right to perform."\
-> `Prohibition`: "A statement in the legal contract that specifies an act that an actor is not permitted to or has no right to perform."\
+> `Prohibition`: "A statement in the legal contract that specifies an act that an actor is not permitted to or has no right to perform."
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
@@ -402,7 +402,7 @@
 >### Analyses
 >
 > `Mentions Automated Analysis`: No, they are talking about automated detection or identification \
-> `Obligations and right`: they do not give a definition\
+> `Obligations and right`: they do not give a definition
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
