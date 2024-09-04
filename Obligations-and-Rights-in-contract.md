@@ -209,12 +209,10 @@
 >### Analyses
 >
 > `Mentions Automated Analysis`: No \
-> `Obligation`: \
-> `Right`: \
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> | deontic modalities detection (RIGHTS AND DUTIES: Obligation, Permission, Entitlement) | | NLP | Rule-based |
+> | deontic modalities detection (RIGHTS AND DUTIES: Obligation, Permission, Entitlement and prohibitions) | | NLP | Rule-based |
 > 
 > ### Approach
 ><img width="411" alt="Screenshot 2024-09-04 at 17 54 24" src="https://github.com/user-attachments/assets/a0ca89a1-540c-4aa6-8d4f-cd718465bd0f">
@@ -258,6 +256,10 @@
 >### Analyses
 >
 > `Mentions Automated Analysis`: No\
+> `Obligation`: obligations are typically designated following keywords represented by, for example, shall, will, or must.\
+> `Right`: rights are designated typically following keywords represented by, for example, may or is entitled to\
+> `Condition`: rights and the obligations specified in a contract are often subject to certain conditions under which they are effective. These are described using keywords represented by, for example, if, when or in the event that.\
+> `Exception`: a contract often uses exceptions for rights and obligations. Typically, exceptions are described using keywords such as except for or unless.\
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
