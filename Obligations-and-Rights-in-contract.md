@@ -4,10 +4,11 @@
 >  3. [Adam Zachary Wyner et al. 2011 AIA](#rule_extraction)
 >  4. [John J. Camilleri et al. 2018 SAC](#normative_documents)
 >  5. [Elliott Ash et al. 2020 ICDMW](#unsupervised_extraction_o_r)
->  6. [Vivek Joshi et al. 2021 ESEC/FSE](#domain_adaptation_deontic_modalities)
->  7. [Abhilasha Sancheti et al. 2022 CEMNLP](#agent_specific_deontic)
->  8. [Gokul Rejithkumar et al. 2023 REW](#deontic_modalities)
->  9. [Abhilasha Sancheti et al. 2023 CEMNLP](#read_contract)
+>  6. [Ruka Funaki et al. 2020 LREC](#contract_corpus)
+>  7. [Vivek Joshi et al. 2021 ESEC/FSE](#domain_adaptation_deontic_modalities)
+>  8. [Abhilasha Sancheti et al. 2022 CEMNLP](#agent_specific_deontic)
+>  9. [Gokul Rejithkumar et al. 2023 REW](#deontic_modalities)
+>  10. [Abhilasha Sancheti et al. 2023 CEMNLP](#read_contract)
 
 <br>
 
@@ -239,7 +240,52 @@
 <br>
 
 >
-> ### 6. General<a name="domain_adaptation_deontic_modalities"></a>
+> ### 6. General<a name="contract_corpus"></a>
+>
+> `Paper title`: A Contract Corpus for Recognizing Rights and Obligations \
+> `Authors`: Funaki, Ruka and Nagata, Yusuke  and Suenaga, Kohei  and Mori, Shinsuke \
+> `Publication`: Proceedings of the Twelfth Language Resources and Evaluation Conference \
+> `Year`: 2020 \
+> `DOI/URL`: https://aclanthology.org/2020.lrec-1.251
+>
+> ### Summary
+> 
+> 
+>### Analyses
+>
+> `Mentions Automated Analysis`: \
+> `Obligation`: \
+> `Right`: \
+>
+> | Operation  |  Tool | Paradigm  | Approach  |
+> |------------|-------|-----------|-----------|
+> |  | | | |
+> 
+> ### Approach
+>
+>
+> #### Code
+>
+> `Code Url`:  \
+> `Available`: 
+> 
+> #### Tools
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+> #### Datasets
+> 
+> `Name`:  \
+> `Url`: \
+> `Available`:
+>
+
+<br>
+
+>
+> ### 7. General<a name="domain_adaptation_deontic_modalities"></a>
 >
 > `Paper title`: Domain Adaptation for an Automated Classification of Deontic Modalities in Software Engineering Contracts \
 > `Authors`: Joshi, Vivek and Anish, Preethu Rose and Ghaisas, Smita \
@@ -285,7 +331,7 @@
 <br>
 
 >
-> ### 7. General<a name="agent_specific_deontic"></a>
+> ### 8. General<a name="agent_specific_deontic"></a>
 >
 > `Paper title`: Agent-Specific Deontic Modality Detection in Legal Language\
 > `Authors`: Sancheti, Abhilasha and Garimella, Aparna and Srinivasan, Balaji and Rudinger, Rachel \
@@ -338,7 +384,7 @@
 
 
 >
-> ### 8. General<a name="deontic_modalities"></a>
+> ### 9. General<a name="deontic_modalities"></a>
 >
 > `Paper title`: Automated Identification of Deontic Modalities in Software Engineering Contracts: A Domain Adaptation-based Generative Approach \
 > `Authors`: Rejithkumar, Gokul and Anish, Preethu and Ghaisas, Smita \
@@ -383,7 +429,7 @@
 
 
 >
-> ### 9. General<a name="read_contract"></a>
+> ### 10. General<a name="read_contract"></a>
 >
 > `Paper title`: What to Read in a Contract? Party-Specific Summarization of Legal Obligations, Entitlements, and Prohibitions\
 > `Authors`: Abhilasha Sancheti, Aparna Garimella, Balaji Vasan Srinivasan, Rachel Rudinger \
