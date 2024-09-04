@@ -204,37 +204,37 @@
 > `DOI/URL`: doi: 10.1109/ICDMW51313.2020.00112
 >
 > ### Summary
-> 
+> Presents an unsupervised legal document parser that analyses labor union contracts by breaking them down into rights and duties assigned to different parties (workers, employers, unions). Using natural language processing and insights from deontic logic, the system identifies key provisions like obligations, permissions, prohibitions, and entitlements, and attributes them to the relevant parties. The parser was tested on a large dataset of 35,000 Canadian labor contracts. It uses linguistic patterns to extract legal clauses and applies topic modeling to categorise and analyse different parts of the contracts.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
+> `Mentions Automated Analysis`: No \
 > `Obligation`: \
 > `Right`: \
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (RIGHTS AND DUTIES: Obligation, Permission, Entitlement) | | NLP | Rule-based |
 > 
 > ### Approach
->
+><img width="411" alt="Screenshot 2024-09-04 at 17 54 24" src="https://github.com/user-attachments/assets/a0ca89a1-540c-4aa6-8d4f-cd718465bd0f">
 >
 > #### Code
 >
-> `Code Url`:  \
-> `Available`: 
+> `Code Url`:  https://github.com/elliottash/labor-contracts \
+> `Available`: (partial) Yes
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
