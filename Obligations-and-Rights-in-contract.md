@@ -249,37 +249,39 @@
 > `DOI/URL`: https://aclanthology.org/2020.lrec-1.251
 >
 > ### Summary
+> Introduces a project aimed at simplifying contract review using natural language processing (NLP). Contracts are often difficult to understand, so the authors created a dataset of annotated contracts to help identify key elements like parties, rights, obligations, conditions, and exceptions. The dataset includes contracts in both English and Japanese, all drafted by lawyers. Using this annotated data, they tested a machine learning model that successfully recognised and labeled these contract components. The results were promising, showing that this approach could help automate the process of contract analysis. 
 > 
-> 
+><img width="461" alt="Screenshot 2024-09-04 at 19 50 23" src="https://github.com/user-attachments/assets/c1030a81-bc62-4a8c-94be-46b57b42ccc6">
+><img width="496" alt="Screenshot 2024-09-04 at 19 50 45" src="https://github.com/user-attachments/assets/07f1debe-2b2a-43c0-9227-40f955d907a4">
+>
+>
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
+> `Mentions Automated Analysis`: No\
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (obligations, right, condition and exception) | | NLP | RNN |
 > 
 > ### Approach
->
+><img width="1045" alt="Screenshot 2024-09-04 at 19 39 42" src="https://github.com/user-attachments/assets/2d379184-ec9d-48c7-9057-d8583c5c22e9">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 
 <br>
