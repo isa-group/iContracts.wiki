@@ -294,37 +294,44 @@
 > `DOI/URL`: 10.18653/v1/2022.emnlp-main.795
 >
 > ### Summary
-> 
+> Introduces LEXDEMOD, a newly developed corpus of English contract language annotated for deontic modalities—obligations, entitlements, prohibitions, and permissions—with respect to specific agents within the contracts. This corpus addresses a crucial gap in legal language processing due to the specialized language of contracts (legalese) and the lack of available annotated datasets, which hampers the development of tools that can help non-experts understand legal documents. The authors use a linguistically-informed taxonomy to annotate the corpus and then employ Transformer-based models to perform two main tasks: agent-specific multi-label deontic modality classification, and agent-specific deontic modality and trigger span detection. Their findings demonstrate that the models trained on this corpus can generalize across various types of contracts and effectively identify key contractual elements, with a particular effectiveness in detecting red flags in legal agreements. The paper points to future work in joint-modeling of these tasks and creating tools to provide "at a glance" summaries of contracts, enhancing their accessibility for laypersons.
 > 
 >### Analyses
 >
-> `Mentions Automated Analysis`: \
-> `Obligation`: \
-> `Right`: \
+> `Mentions Automated Analysis`: No \
+> `Obligations and right`: 
+><img width="824" alt="Screenshot 2024-09-04 at 12 15 16" src="https://github.com/user-attachments/assets/0154ae48-ca32-4ee1-8889-dd2238147742">
 >
 > | Operation  |  Tool | Paradigm  | Approach  |
 > |------------|-------|-----------|-----------|
-> |  | | | |
+> | deontic modalities detection (obligations, entitlement, prohibition, permissions, no obligations and no entitlement) | | NLP | LLM |
 > 
 > ### Approach
->
+> <img width="1006" alt="Screenshot 2024-09-04 at 12 04 52" src="https://github.com/user-attachments/assets/c834afcd-9a46-4a1a-b96a-ae5e4a5d136a">
 >
 > #### Code
 >
 > `Code Url`:  \
-> `Available`: 
+> `Available`: No
 > 
 > #### Tools
 > 
 > `Name`:  \
 > `Url`: \
-> `Available`:
+> `Available`: No
 >
 > #### Datasets
 > 
-> `Name`:  \
-> `Url`: \
-> `Available`:
+> `Name`: LEXDEMOD \
+> `Url`: https://github.com/adobe-research/LexDeMod \
+> `Available`: Yes
+> `Information`: 
+>* categorizer: contains train.txt, dev.txt, and test.txt files for the 3 folds used to train and evaluate the content categorizer -- each >line contains data in the form [PARTY] sentence label (list of 1s and 0s indicating the presence or absense of a category). Category = ["obligations", "entitlement", "prohibition", "permissions", "no obligations", "no entitlement"]
+>
+> * ranker: contains train.txt, dev.txt, and test.txt files for the 3 folds used to train and evaluate the importance ranker -- each line >contains data in the form [PARTY] sentence1 </s> sentence2 label (0 if sentence1 is more important than sentence2, 1 otherwise)
+>
+> * ete: contains ground truth summaries for contracts (end-to-end summarisation) at compression ratios 0.5, 0.10, 0.15 for each fold in the >form of a json file. -- each json is a list of jsons for 5 contracts; for each contract a ranked list of obligations (obl), entitlements (ent), and prohibitions (pro) is present both for tenant and landlord
+> 
 >
 
 <br>
