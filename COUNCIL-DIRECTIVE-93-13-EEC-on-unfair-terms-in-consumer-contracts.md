@@ -86,3 +86,8 @@
     - **Casuística:** estipulaciones que limitan la capacidad del cliente para tomar acciones legales, como cláusulas de arbitraje obligatorio o limitaciones en los medios de prueba disponibles para el cliente.
     - **Ejemplo:** This Agreement shall be governed by and construed in accordance with the laws of the State of California and the federal laws of the United States **Etiquetado: Choice-of-Law 91%**. Any dispute, controversy or claim arising out of or relating to this Agreement, including its validity, interpretation or enforceability, shall first be resolved through mediation in the Northern District of California under the rules of the mediation institution chosen by the parties. **Etiquetado: Arbitration 51% and Jurisdiction 55%**
 
+## Resultados
+
+* De los 18 elementos de la lista, 9 ejemplos no son clasificados como abusivos. 
+* Tipo **Content Removal** definido por Lippi et al. El proveedor tiene el derecho a eliminar el contenido del cliente del servicio. Este tipo no se observa en la Directiva, parece ser que lo saquen de la GDPR.
+* Loos et al. referencia a otras leyes y sentencias del tribunal supremo para justificar los tipos Jurisdiction y Choice of Law
