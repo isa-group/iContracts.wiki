@@ -9,7 +9,7 @@
 - **Cláusula (b)**: **Liability Exclusions and Limitations**
     - **Directiva:** excluir o limitar de forma inadecuada los derechos legales del consumidor con respecto al profesional o a otra parte en caso de incumplimiento total o parcial, o de cumplimiento defectuoso de una cualquiera de las obligaciones contractuales por el profesional, incluida la posibilidad de compensar sus deudas respecto del profesional mediante créditos que ostente en contra de este último
     - **Casuística:** un contrato que impide al usuario reclamar daños o que limita severamente la compensación en caso de incumplimiento del nivel de servicio acordado, como caídas del sistema o pérdida de conectividad.
-    - **Ejemplo: ** In no event shall Supplier be liable to Customer for indirect, incidental, special, consequential or exemplary damages, including but not limited to lost profits, even if Supplier has been advised of the possibility of such damages. **Etiquetado: Limitation of Liability 95%**
+    - **Ejemplo:** In no event shall Supplier be liable to Customer for indirect, incidental, special, consequential or exemplary damages, including but not limited to lost profits, even if Supplier has been advised of the possibility of such damages. **Etiquetado: Limitation of Liability 95%**
 
 - **Cláusula (c)**: 
     - **Directiva:** prever un compromiso en firme del consumidor mientras que la ejecución de las prestaciones del profesional está supeditada a una condición cuya realización depende únicamente de su voluntad;
