@@ -90,4 +90,12 @@
 
 * De los 18 elementos de la lista, 9 ejemplos no son clasificados como abusivos. 
 * Tipo **Content Removal** definido por Lippi et al. El proveedor tiene el derecho a eliminar el contenido del cliente del servicio. Este tipo no se observa en la Directiva, parece ser que lo saquen de la GDPR.
-* Loos et al. referencia a otras leyes y sentencias del tribunal supremo para justificar los tipos Jurisdiction y Choice of Law
+* Loos et al. referencia a otras leyes y sentencias del tribunal supremo para justificar los tipos Jurisdiction y Choice of Law.
+* ¿Qué tipo de cláusulas no categorizan?
+    * Condiciones de entrega del servicio abusivas para el cliente (c)
+    * Obligación de indemnizar al proveedor, sin que el tenga dicha obligación (d,e)
+    * Prorrogar automáticamente un contrato sin avisar
+    * Conceder al proveedor el derecho de decir si el servicio se ajusta a lo estipulado
+    * Obligar al consumidor a cumplir con todas sus obligaciones aun cuando el profesional no hubiera cumplido con las suyas
+    * Permitir que el proveedor transfiera el contrato a otra empresa sin el consentimiento del cliente
+
