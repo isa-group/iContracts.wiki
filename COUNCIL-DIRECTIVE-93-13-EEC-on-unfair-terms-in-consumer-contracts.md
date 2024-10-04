@@ -14,7 +14,7 @@
 - **Cláusula (c)**: 
     - **Directiva:** prever un compromiso en firme del consumidor mientras que la ejecución de las prestaciones del profesional está supeditada a una condición cuya realización depende únicamente de su voluntad;
     - **Casuística:** un proveedor de servicios en la nube puede requerir que el cliente cumpla ciertas condiciones, cuya satisfacción depende únicamente del proveedor, para activar características clave del servicio.
-    - **Ejemplo:** The customer agrees to comply with all conditions and requirements specified by the provider for access to and use of certain key features of the service. The determination of whether such conditions have been met shall be made solely at the provider's discretion. **Etiquetado: no unfair term found**
+    - **Ejemplo:** The customer agrees to comply with all conditions and requirements specified by the provider for access to and use of certain key features of the service. The determination of whether such conditions have been met shall be made solely at the provider's discretion. **Etiquetado: no unfair term found** Puede ser por ejemplo: se suspende la provisión del servicio de almacenamiento, si se está recibiendo alta demanda.
 
 - **Cláusula (d)**: 
     - **Directiva:** permitir que el profesional retenga las cantidades abonadas por el consumidor, si éste renuncia a la celebración o la ejecución del contrato, sin disponer que el consumidor tiene derecho a percibir del profesional una indemnización por una cantidad equivalente cuando sea éste el que renuncie;
